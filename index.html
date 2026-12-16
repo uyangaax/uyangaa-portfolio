@@ -1,122 +1,2962 @@
-<!DOCTYPE html>
-<html lang="en">
-<head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <meta name="theme-color" content="#080914" />
-  <meta name="description" content="Uyanga — Frontend Developer Portfolio" />
-  <title>Uyanga — Creative Developer</title>
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="style.css" />
-</head>
-<body>
-  <div class="ambient ambient-one"></div>
-  <div class="ambient ambient-two"></div>
-  <header class="site-header">
-    <a class="brand" href="#home">UYANGA<span>.</span></a>
-    <button class="menu-toggle" aria-label="Open navigation" aria-expanded="false">☰</button>
-    <nav class="nav" id="nav">
-      <a href="#home" class="nav-link active">Home</a>
-      <a href="#projects" class="nav-link">Projects</a>
-      <a href="#about" class="nav-link">About</a>
-      <a href="#contact" class="nav-link">Contact</a>
-    </nav>
-    <a class="header-cta" href="#contact">Let's Talk <span>↗</span></a>
-  </header>
+<!doctype html>
+<html lang="en" data-theme="light">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Uyangaa — Full-stack Developer &amp; AI Enthusiast</title>
+    <meta
+      name="description"
+      content="Personal portfolio of Ananya, a full-stack developer and AI enthusiast."
+    />
+    <link
+      rel="icon"
+      href="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyMDAgMjAwIiB3aWR0aD0iMjAwIiBoZWlnaHQ9IjIwMCI+CiAgPGRlZnM+PGxpbmVhckdyYWRpZW50IGlkPSJiIiB4MT0iMCIgeTE9IjAiIHgyPSIxIiB5Mj0iMSI+PHN0b3Agb2Zmc2V0PSIwIiBzdG9wLWNvbG9yPSIjZmJjZmU4Ii8+PHN0b3Agb2Zmc2V0PSIxIiBzdG9wLWNvbG9yPSIjYzRiNWZkIi8+PC9saW5lYXJHcmFkaWVudD48L2RlZnM+CiAgPHJlY3Qgd2lkdGg9IjIwMCIgaGVpZ2h0PSIyMDAiIGZpbGw9InVybCgjYikiLz4KICA8cGF0aCBkPSJNNDAgMjAwYzAtNDAgMjgtNTggNjAtNThzNjAgMTggNjAgNTh6IiBmaWxsPSIjZjQ3MmI2Ii8+CiAgPGVsbGlwc2UgY3g9IjEwMCIgY3k9IjkyIiByeD0iNDIiIHJ5PSI0OCIgZmlsbD0iIzNiMmEzZCIvPgogIDxlbGxpcHNlIGN4PSIxMDAiIGN5PSIxMDAiIHJ4PSIzNCIgcnk9IjM4IiBmaWxsPSIjZmRlM2QzIi8+CiAgPHBhdGggZD0iTTY0IDkyYzQtMjYgMjItMzYgNDAtMzQgMTggMiAzMiAxNCAzNCAzNC0xNC0xMi0zOC0xOC03NCAweiIgZmlsbD0iIzNiMmEzZCIvPgogIDxjaXJjbGUgY3g9Ijg2IiBjeT0iMTA0IiByPSI0IiBmaWxsPSIjM2IyYTNkIi8+PGNpcmNsZSBjeD0iMTE0IiBjeT0iMTA0IiByPSI0IiBmaWxsPSIjM2IyYTNkIi8+CiAgPGNpcmNsZSBjeD0iNzgiIGN5PSIxMTYiIHI9IjYiIGZpbGw9IiNmOWE4ZDQiIG9wYWNpdHk9Ii43Ii8+PGNpcmNsZSBjeD0iMTIyIiBjeT0iMTE2IiByPSI2IiBmaWxsPSIjZjlhOGQ0IiBvcGFjaXR5PSIuNyIvPgogIDxwYXRoIGQ9Ik05MiAxMjBxOCA3IDE2IDAiIHN0cm9rZT0iI2MyNDEwYyIgc3Ryb2tlLXdpZHRoPSIzIiBmaWxsPSJub25lIiBzdHJva2UtbGluZWNhcD0icm91bmQiLz4KICA8cGF0aCBkPSJNMTMyIDU4bDI2LTE0LTIgMzJ6TTEzMiA1OGwtMjItMTYgMiAzMnoiIGZpbGw9IiNlYzQ4OTkiLz48Y2lyY2xlIGN4PSIxMzIiIGN5PSI1OCIgcj0iNyIgZmlsbD0iI2RiMjc3NyIvPgo8L3N2Zz4K"
+      type="image/svg+xml"
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Caveat:wght@600;700&family=Inter:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <style>
+      /* ==========================================================
+   style.css — өнгө, фонтыг :root дотор солино.
+   Dark mode → [data-theme="dark"] хэсэг.
+   ========================================================== */
+      :root {
+        --pink: #ec4899;
+        --pink-d: #db2777;
+        --accent: #db2777;
+        --lav: #a78bfa;
+        --sky: #7dd3fc;
 
-  <main>
-    <section class="hero section" id="home">
-      <div class="hero-copy reveal">
-        <span class="eyebrow"><i></i> FRONTEND DEVELOPER</span>
-        <h1>UYANGA<span class="gradient-text">.</span></h1>
-        <h2>Dream Big.<br><span class="gradient-text">Code Bigger.</span></h2>
-        <p class="hero-description">I build thoughtful digital experiences with clean code, creative ideas, and a little bit of curiosity.</p>
-        <div class="hero-actions">
-          <a class="button button-primary" href="#projects">Explore My Work <span>↓</span></a>
-          <a class="text-link" href="#about">More about me <span>↗</span></a>
+        --ink: #3b2a52;
+        --ink-soft: #6b5b80;
+        --page: linear-gradient(180deg, #ffe4f1 0%, #ece3ff 40%, #d6ebff 100%);
+        --glass: rgba(255, 255, 255, 0.6);
+        --glass-edge: rgba(255, 255, 255, 0.8);
+        --tint: rgba(255, 255, 255, 0.35);
+        --field: rgba(255, 255, 255, 0.8);
+        --shadow: 0 10px 30px rgba(168, 85, 247, 0.16);
+        --glow: 0 16px 40px rgba(236, 72, 153, 0.3);
+        --note: #fff3a6;
+        --note-ink: #5c4a00;
+
+        --radius: 22px;
+        --font-body: "Inter", system-ui, -apple-system, "Segoe UI", sans-serif;
+        --font-script: "Caveat", "Segoe Script", cursive;
+      }
+
+      [data-theme="dark"] {
+        --accent: #f472b6;
+        --ink: #f4edff;
+        --ink-soft: #c9bce6;
+        --page: linear-gradient(180deg, #150f30 0%, #1f1550 50%, #101a40 100%);
+        --glass: rgba(38, 26, 78, 0.62);
+        --glass-edge: rgba(255, 255, 255, 0.16);
+        --tint: rgba(255, 255, 255, 0.04);
+        --field: rgba(255, 255, 255, 0.08);
+        --shadow: 0 10px 30px rgba(0, 0, 0, 0.45);
+        --note: #5b4a1c;
+        --note-ink: #ffeaa0;
+      }
+
+      /* ===== Reset ===== */
+      *,
+      *::before,
+      *::after {
+        box-sizing: border-box;
+        margin: 0;
+        padding: 0;
+      }
+      html {
+        scroll-behavior: smooth;
+      }
+      body {
+        font-family: var(--font-body);
+        color: var(--ink);
+        background: var(--page);
+        background-attachment: fixed;
+        line-height: 1.6;
+        -webkit-font-smoothing: antialiased;
+        overflow-x: hidden;
+      }
+      img,
+      svg {
+        display: block;
+        max-width: 100%;
+      }
+      ul,
+      ol {
+        list-style: none;
+      }
+      a {
+        color: inherit;
+        text-decoration: none;
+      }
+      button {
+        font: inherit;
+        color: inherit;
+        cursor: pointer;
+        border: 0;
+        background: none;
+      }
+      input,
+      textarea {
+        font: inherit;
+        color: inherit;
+      }
+      :focus-visible {
+        outline: 3px solid #7c3aed;
+        outline-offset: 2px;
+        border-radius: 8px;
+      }
+      [data-theme="dark"] :focus-visible {
+        outline-color: #f9a8d4;
+      }
+      .sr {
+        position: absolute;
+        width: 1px;
+        height: 1px;
+        overflow: hidden;
+        clip: rect(0 0 0 0);
+        white-space: nowrap;
+      }
+      .skip {
+        position: fixed;
+        left: 12px;
+        top: -60px;
+        z-index: 300;
+        background: #fff;
+        color: #000;
+        padding: 10px 16px;
+        border-radius: 10px;
+      }
+      .skip:focus {
+        top: 12px;
+      }
+      .ic {
+        width: 1.1em;
+        height: 1.1em;
+        flex: none;
+      }
+
+      [hidden] {
+        display: none !important;
+      }
+
+      /* ===== Glass ===== */
+      .glass {
+        background: var(--glass);
+        border: 1px solid var(--glass-edge);
+        border-radius: var(--radius);
+        box-shadow: var(--shadow);
+        -webkit-backdrop-filter: blur(14px) saturate(1.2);
+        backdrop-filter: blur(14px) saturate(1.2);
+      }
+
+      /* ===== Buttons ===== */
+      .btn {
+        display: inline-flex;
+        align-items: center;
+        justify-content: center;
+        gap: 8px;
+        padding: 11px 20px;
+        border-radius: 999px;
+        font-weight: 600;
+        font-size: 0.9rem;
+        transition:
+          transform 0.2s,
+          box-shadow 0.2s;
+      }
+      .btn:hover {
+        transform: translateY(-2px);
+        box-shadow: var(--glow);
+      }
+      .btn--pink {
+        background: linear-gradient(135deg, #ec4899, #c026d3);
+        color: #fff;
+        box-shadow: 0 8px 20px rgba(219, 39, 119, 0.3);
+      }
+      .btn--ghost {
+        background: rgba(255, 255, 255, 0.85);
+        color: #3b2a52;
+        border: 1px solid rgba(255, 255, 255, 0.9);
+      }
+      [data-theme="dark"] .btn--ghost {
+        background: rgba(255, 255, 255, 0.12);
+        color: #fff;
+        border-color: rgba(255, 255, 255, 0.25);
+      }
+      .icon-btn {
+        display: inline-grid;
+        place-items: center;
+        width: 40px;
+        height: 40px;
+        border-radius: 50%;
+        transition:
+          transform 0.2s,
+          color 0.2s;
+      }
+      .icon-btn:hover {
+        transform: scale(1.1);
+        color: var(--accent);
+      }
+      .icon-btn.is-on {
+        color: var(--accent);
+      }
+
+      /* ===== Sparkles ===== */
+      .sparkles {
+        position: fixed;
+        inset: 0;
+        pointer-events: none;
+        z-index: 1;
+        overflow: hidden;
+      }
+      .sparkles span {
+        position: absolute;
+        color: var(--pink);
+        opacity: 0;
+        animation: twinkle 6s ease-in-out infinite;
+      }
+      [data-theme="dark"] .sparkles span {
+        color: #f9a8d4;
+      }
+      @keyframes twinkle {
+        0%,
+        100% {
+          opacity: 0;
+          transform: translateY(0) scale(0.7);
+        }
+        50% {
+          opacity: 0.75;
+          transform: translateY(-14px) scale(1.1);
+        }
+      }
+
+      /* ===== Top bar ===== */
+      .topbar {
+        position: fixed;
+        top: 0;
+        left: 0;
+        right: 0;
+        z-index: 100;
+        display: grid;
+        grid-template-columns: 1fr auto 1fr;
+        align-items: center;
+        gap: 12px;
+        padding: 14px 28px;
+        pointer-events: none;
+      }
+      .topbar > * {
+        pointer-events: auto;
+      }
+      .logo {
+        font-family: var(--font-script);
+        font-size: 2.1rem;
+        font-weight: 700;
+        line-height: 1;
+        justify-self: start;
+      }
+      .logo span {
+        color: var(--accent);
+      }
+      .logo__heart {
+        font-style: normal;
+        font-size: 0.9rem;
+        color: var(--accent);
+        margin-left: 2px;
+        vertical-align: super;
+      }
+      .nav {
+        padding: 6px;
+        border-radius: 999px;
+      }
+      .nav ul {
+        display: flex;
+        gap: 2px;
+      }
+      .nav a {
+        display: flex;
+        align-items: center;
+        gap: 6px;
+        padding: 9px 18px;
+        border-radius: 999px;
+        font-size: 0.86rem;
+        font-weight: 600;
+        transition:
+          background 0.2s,
+          color 0.2s;
+      }
+      .nav a:hover {
+        background: rgba(236, 72, 153, 0.12);
+      }
+      .nav a.is-active {
+        background: #fff;
+        color: var(--pink-d);
+        box-shadow: 0 4px 12px rgba(168, 85, 247, 0.18);
+      }
+      [data-theme="dark"] .nav a.is-active {
+        background: rgba(255, 255, 255, 0.16);
+        color: #f9a8d4;
+      }
+      .actions {
+        display: flex;
+        align-items: center;
+        gap: 10px;
+        justify-self: end;
+      }
+      .nav-toggle {
+        display: none;
+      }
+
+      /* ===== Hero ===== */
+      .hero {
+        position: relative;
+        min-height: max(100vh, 960px);
+        overflow: hidden;
+      }
+      .world {
+        position: absolute;
+        inset: 0;
+        overflow: hidden;
+        cursor: grab;
+        touch-action: pan-y;
+        user-select: none;
+        -webkit-user-select: none;
+      }
+      .world.is-drag {
+        cursor: grabbing;
+      }
+      .world:focus-visible {
+        outline-offset: -4px;
+      }
+      .world__stage {
+        position: absolute;
+        left: 0;
+        top: 0;
+        width: 2000px;
+        height: 1100px;
+        transform-origin: 0 0;
+        will-change: transform;
+      }
+      .world__bg {
+        width: 2000px;
+        height: 1100px;
+        max-width: none;
+        pointer-events: none;
+      }
+      [data-theme="dark"] .world__bg {
+        filter: brightness(0.5) saturate(1.2) hue-rotate(15deg);
+      }
+
+      .hotspot {
+        position: absolute;
+        z-index: 2;
+        width: 28px;
+        height: 28px;
+        margin: -14px 0 0 -14px;
+        border-radius: 50%;
+      }
+      .hotspot__inner {
+        position: absolute;
+        left: 0;
+        top: 0;
+        height: 28px;
+        display: flex;
+        align-items: center;
+        transform: scale(var(--inv, 1));
+        transform-origin: 14px 14px;
+        transition: filter 0.2s;
+      }
+      .hotspot__num {
+        position: relative;
+        z-index: 1;
+        display: grid;
+        place-items: center;
+        width: 28px;
+        height: 28px;
+        border-radius: 50%;
+        background: var(--pink-d);
+        color: #fff;
+        font-size: 0.72rem;
+        font-weight: 700;
+        border: 2px solid #fff;
+        box-shadow: 0 0 0 4px rgba(236, 72, 153, 0.3);
+        animation: pulse 2.4s ease-in-out infinite;
+      }
+      .hotspot__card {
+        display: flex;
+        flex-direction: column;
+        margin-left: -8px;
+        padding: 6px 14px 6px 18px;
+        border-radius: 12px;
+        background: rgba(255, 255, 255, 0.92);
+        color: #3b2a52;
+        text-align: left;
+        line-height: 1.2;
+        white-space: nowrap;
+        box-shadow: 0 8px 20px rgba(60, 30, 100, 0.2);
+        transition:
+          transform 0.2s,
+          box-shadow 0.2s;
+      }
+      .hotspot__card b {
+        font-size: 0.78rem;
+      }
+      .hotspot__card small {
+        font-size: 0.66rem;
+        color: #6b5b80;
+      }
+      .hotspot:hover .hotspot__card,
+      .hotspot:focus-visible .hotspot__card {
+        transform: translateY(-3px);
+        box-shadow: var(--glow);
+      }
+      @keyframes pulse {
+        50% {
+          box-shadow: 0 0 0 9px rgba(236, 72, 153, 0.12);
+        }
+      }
+
+      .world__fg {
+        position: absolute;
+        inset: 0;
+        pointer-events: none;
+        z-index: 3;
+      }
+      .character {
+        position: absolute;
+        left: 50%;
+        bottom: 56px;
+        width: 220px;
+        margin-left: -110px;
+        animation: bob 4.5s ease-in-out infinite;
+        filter: drop-shadow(0 10px 14px rgba(60, 30, 100, 0.25));
+      }
+      @keyframes bob {
+        50% {
+          transform: translateY(-8px);
+        }
+      }
+      .signpost {
+        position: absolute;
+        left: 410px;
+        bottom: 150px;
+        width: 150px;
+      }
+      .signpost::after {
+        content: "";
+        position: absolute;
+        left: 62px;
+        top: 20px;
+        width: 16px;
+        height: 330px;
+        background: linear-gradient(90deg, #6b4a36, #8d6a4e);
+        border-radius: 6px;
+        z-index: -1;
+      }
+      .signpost li {
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        margin-bottom: 8px;
+        padding: 7px 14px;
+        background: linear-gradient(180deg, #9b7352, #7c5a40);
+        color: #ffe9d2;
+        font-size: 0.82rem;
+        font-weight: 600;
+        border-radius: 6px 12px 12px 6px;
+        box-shadow: 0 4px 10px rgba(0, 0, 0, 0.25);
+        transform: rotate(calc((var(--i) - 2) * 1.6deg))
+          translateX(calc(var(--i) % 2 * 10px));
+      }
+      .signpost i {
+        font-style: normal;
+        font-size: 0.7rem;
+        opacity: 0.85;
+      }
+
+      .world__hint {
+        position: absolute;
+        z-index: 6;
+        left: 50%;
+        bottom: 20px;
+        transform: translateX(-50%);
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        gap: 8px;
+        padding: 10px 18px;
+        font-size: 0.8rem;
+        font-weight: 500;
+        border-radius: 18px;
+      }
+      .hint__text--touch {
+        display: none;
+      }
+      .keys {
+        display: flex;
+        gap: 6px;
+      }
+      .key {
+        width: 34px;
+        height: 34px;
+        border-radius: 8px;
+        background: rgba(255, 255, 255, 0.9);
+        color: #3b2a52;
+        font-weight: 700;
+        font-size: 0.78rem;
+        box-shadow: 0 3px 0 rgba(168, 85, 247, 0.3);
+      }
+      .key:active {
+        transform: translateY(2px);
+        box-shadow: none;
+      }
+
+      .hero__left {
+        position: absolute;
+        z-index: 5;
+        left: 28px;
+        top: 84px;
+        width: 350px;
+        pointer-events: none;
+      }
+      .hero__left > * {
+        pointer-events: auto;
+      }
+      .hero__label {
+        font-size: 0.78rem;
+        font-weight: 700;
+        letter-spacing: 0.12em;
+        color: var(--accent);
+        margin-bottom: 10px;
+      }
+      .hero h1 {
+        font-size: clamp(2.2rem, 3.2vw, 3rem);
+        line-height: 1.12;
+        font-weight: 600;
+        letter-spacing: -0.02em;
+      }
+      .accent {
+        color: var(--accent);
+      }
+      .script {
+        font-family: var(--font-script);
+        font-size: 1.25em;
+        font-weight: 700;
+        display: inline-block;
+      }
+      .hero__bio {
+        margin: 14px 0 18px;
+        font-size: 0.9rem;
+        color: var(--ink-soft);
+        max-width: 330px;
+      }
+      .hero__btns {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 10px;
+        margin-bottom: 14px;
+      }
+
+      .mini-card {
+        padding: 12px 16px;
+        margin-bottom: 10px;
+        border-radius: 18px;
+      }
+      .mini-card h2 {
+        font-size: 0.66rem;
+        letter-spacing: 0.12em;
+        text-transform: uppercase;
+        color: var(--ink-soft);
+        margin-bottom: 8px;
+        font-weight: 700;
+      }
+      .quest {
+        display: grid;
+        grid-template-columns: 1fr 64px;
+        gap: 4px 10px;
+      }
+      .quest__text p {
+        font-size: 0.8rem;
+        line-height: 1.35;
+      }
+      .quest .dot {
+        color: var(--pink);
+        font-size: 0.55rem;
+      }
+      .quest__avatar {
+        width: 64px;
+        height: 64px;
+        border-radius: 50%;
+        grid-row: span 1;
+        align-self: center;
+      }
+      .quest__bar {
+        grid-column: 1 / -1;
+      }
+      .quest__row {
+        display: flex;
+        justify-content: space-between;
+        font-size: 0.7rem;
+        font-weight: 600;
+        margin-bottom: 4px;
+      }
+      .quest__exp {
+        font-size: 0.68rem;
+        color: var(--ink-soft);
+        margin-top: 3px;
+      }
+      .bar {
+        height: 7px;
+        border-radius: 99px;
+        background: rgba(168, 85, 247, 0.18);
+        overflow: hidden;
+      }
+      .bar i {
+        display: block;
+        height: 100%;
+        border-radius: inherit;
+        background: linear-gradient(90deg, #f472b6, #c084fc);
+      }
+
+      .techs {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 8px;
+        align-items: flex-start;
+      }
+      .techs--extra {
+        margin-top: 10px;
+      }
+      .tech {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        gap: 3px;
+        width: 44px;
+      }
+      .tech__ico {
+        display: grid;
+        place-items: center;
+        width: 34px;
+        height: 34px;
+        border-radius: 10px;
+        color: #fff;
+        font-size: 0.72rem;
+        font-weight: 700;
+      }
+      .tech__name {
+        font-size: 0.56rem;
+        color: var(--ink-soft);
+        white-space: nowrap;
+      }
+      .tech__more {
+        width: 34px;
+        height: 34px;
+        border-radius: 10px;
+        background: rgba(168, 85, 247, 0.15);
+        font-weight: 700;
+        font-size: 0.75rem;
+      }
+      .socials {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 10px;
+      }
+      .socials li {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        gap: 3px;
+        width: 46px;
+      }
+      .socials a {
+        display: grid;
+        place-items: center;
+        width: 34px;
+        height: 34px;
+        border-radius: 10px;
+        background: rgba(255, 255, 255, 0.85);
+        color: var(--pink-d);
+        transition:
+          transform 0.2s,
+          box-shadow 0.2s;
+      }
+      [data-theme="dark"] .socials a {
+        background: rgba(255, 255, 255, 0.12);
+        color: #f9a8d4;
+      }
+      .socials a:hover {
+        transform: translateY(-3px);
+        box-shadow: var(--glow);
+      }
+      .socials span {
+        font-size: 0.56rem;
+        color: var(--ink-soft);
+      }
+      .tagline {
+        display: inline-flex;
+        align-items: center;
+        gap: 8px;
+        padding: 9px 16px;
+        font-size: 0.78rem;
+        font-weight: 500;
+        border-radius: 999px;
+      }
+      .tagline__ico {
+        color: var(--accent);
+        display: grid;
+      }
+
+      /* ===== Sidebar ===== */
+      .hero__right {
+        position: absolute;
+        z-index: 5;
+        right: 24px;
+        top: 84px;
+        width: 272px;
+        display: flex;
+        flex-direction: column;
+        gap: 12px;
+      }
+      .side-card {
+        padding: 16px;
+      }
+      .side-title {
+        font-size: 0.62rem;
+        letter-spacing: 0.14em;
+        font-weight: 700;
+        color: var(--ink-soft);
+        margin-bottom: 8px;
+      }
+      .profile {
+        display: flex;
+        gap: 12px;
+        align-items: center;
+        padding-bottom: 12px;
+        border-bottom: 1px solid var(--glass-edge);
+        margin-bottom: 12px;
+      }
+      .profile img {
+        width: 56px;
+        height: 56px;
+        border-radius: 50%;
+        border: 2px solid #fff;
+      }
+      .profile h2 {
+        font-size: 1rem;
+      }
+      .profile p {
+        font-size: 0.72rem;
+        color: var(--ink-soft);
+        line-height: 1.35;
+      }
+      .xp__row {
+        display: flex;
+        align-items: center;
+        gap: 8px;
+        margin-bottom: 12px;
+      }
+      .xp__row .bar {
+        flex: 1;
+      }
+      .xp__badge {
+        padding: 2px 7px;
+        border-radius: 8px;
+        background: linear-gradient(135deg, #fbbf24, #f59e0b);
+        color: #fff;
+        font-size: 0.62rem;
+        font-weight: 700;
+      }
+      .xp__val {
+        font-size: 0.68rem;
+        font-weight: 600;
+      }
+      .badges ul {
+        display: flex;
+        gap: 8px;
+        margin-bottom: 12px;
+      }
+      .badges li {
+        display: grid;
+        place-items: center;
+        width: 38px;
+        height: 38px;
+        border-radius: 12px;
+        background: rgba(255, 255, 255, 0.85);
+      }
+      [data-theme="dark"] .badges li {
+        background: rgba(255, 255, 255, 0.12);
+      }
+      .view-all {
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        font-size: 0.68rem;
+        font-weight: 700;
+        letter-spacing: 0.1em;
+      }
+      .view-all:hover {
+        color: var(--accent);
+      }
+      .player__top {
+        display: flex;
+        align-items: center;
+        gap: 10px;
+      }
+      .player__cover {
+        display: grid;
+        place-items: center;
+        width: 44px;
+        height: 44px;
+        border-radius: 12px;
+        font-size: 1.3rem;
+        background: linear-gradient(135deg, #fbcfe8, #c4b5fd);
+      }
+      .player__meta {
+        flex: 1;
+        display: flex;
+        flex-direction: column;
+        line-height: 1.25;
+      }
+      .player__meta b {
+        font-size: 0.86rem;
+      }
+      .player__meta small {
+        font-size: 0.7rem;
+        color: var(--ink-soft);
+      }
+      .player__heart.is-on {
+        color: var(--pink);
+      }
+      .player__heart.is-on svg {
+        fill: currentColor;
+      }
+      .player input[type="range"] {
+        width: 100%;
+        margin: 10px 0 4px;
+        -webkit-appearance: none;
+        appearance: none;
+        height: 6px;
+        border-radius: 99px;
+        background: linear-gradient(
+          90deg,
+          #ec4899 var(--p, 0%),
+          rgba(168, 85, 247, 0.2) var(--p, 0%)
+        );
+      }
+      .player input[type="range"]::-webkit-slider-thumb {
+        -webkit-appearance: none;
+        width: 14px;
+        height: 14px;
+        border-radius: 50%;
+        background: #fff;
+        border: 3px solid var(--pink);
+      }
+      .player input[type="range"]::-moz-range-thumb {
+        width: 10px;
+        height: 10px;
+        border-radius: 50%;
+        background: #fff;
+        border: 3px solid var(--pink);
+      }
+      .player__ctrl {
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        gap: 14px;
+      }
+      .player__play {
+        background: var(--pink-d);
+        color: #fff;
+        width: 42px;
+        height: 42px;
+      }
+      .player__play:hover {
+        color: #fff;
+      }
+      .note {
+        position: relative;
+        align-self: flex-end;
+        width: 190px;
+        padding: 18px 16px 14px;
+        background: var(--note);
+        color: var(--note-ink);
+        transform: rotate(3deg);
+        border-radius: 4px 4px 14px 4px;
+        box-shadow: 0 10px 20px rgba(0, 0, 0, 0.18);
+      }
+      .note::before {
+        content: "";
+        position: absolute;
+        top: -10px;
+        left: 50%;
+        width: 60px;
+        height: 18px;
+        margin-left: -30px;
+        background: rgba(244, 114, 182, 0.7);
+        transform: rotate(-3deg);
+      }
+      .note__title {
+        font-size: 0.6rem;
+        letter-spacing: 0.1em;
+        font-weight: 700;
+      }
+      .note__text {
+        font-family: var(--font-script);
+        font-size: 1.6rem;
+        line-height: 1.05;
+        margin-top: 4px;
+        font-weight: 700;
+      }
+      .note__heart {
+        position: absolute;
+        right: 12px;
+        bottom: 10px;
+        color: var(--pink-d);
+      }
+
+      /* ===== Mini map ===== */
+      .minimap {
+        position: absolute;
+        z-index: 5;
+        right: 316px;
+        bottom: 24px;
+        width: 214px;
+        padding: 10px;
+        border-radius: 18px;
+      }
+      .minimap__title {
+        font-size: 0.58rem;
+        letter-spacing: 0.14em;
+        font-weight: 700;
+        color: var(--ink-soft);
+        margin-bottom: 6px;
+      }
+      .minimap svg {
+        width: 100%;
+        height: auto;
+        border-radius: 12px;
+        cursor: pointer;
+      }
+      .minimap__zoom {
+        position: absolute;
+        right: -14px;
+        top: 50%;
+        transform: translateY(-50%);
+        display: flex;
+        flex-direction: column;
+        gap: 6px;
+      }
+      .minimap__zoom .icon-btn {
+        width: 32px;
+        height: 32px;
+        border-radius: 10px;
+      }
+
+      /* ===== Sections ===== */
+      .section {
+        position: relative;
+        z-index: 2;
+        padding: 100px 0;
+        scroll-margin-top: 0;
+      }
+      .section--tint {
+        background: var(--tint);
+      }
+      .container {
+        width: min(1120px, 92%);
+        margin-inline: auto;
+      }
+      .section__head {
+        margin-bottom: 40px;
+      }
+      .eyebrow {
+        font-family: var(--font-script);
+        font-size: 1.7rem;
+        font-weight: 700;
+        color: var(--accent);
+        line-height: 1;
+      }
+      .section h2 {
+        font-size: clamp(1.9rem, 4vw, 2.6rem);
+        letter-spacing: -0.02em;
+        line-height: 1.15;
+      }
+      .grid {
+        display: grid;
+        gap: 22px;
+      }
+      .grid--projects {
+        grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+      }
+      .grid--skills {
+        grid-template-columns: repeat(auto-fill, minmax(250px, 1fr));
+      }
+      .grid--journal {
+        grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+      }
+      .card {
+        overflow: hidden;
+        transition:
+          transform 0.3s,
+          box-shadow 0.3s;
+      }
+      .card:hover {
+        transform: translateY(-6px);
+        box-shadow: var(--glow);
+      }
+      .card img {
+        width: 100%;
+        aspect-ratio: 16 / 10;
+        object-fit: cover;
+      }
+      .card__body {
+        padding: 20px;
+      }
+      .card h3 {
+        font-size: 1.15rem;
+        margin-bottom: 6px;
+      }
+      .card p {
+        font-size: 0.9rem;
+        color: var(--ink-soft);
+      }
+      .tags {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 6px;
+        margin: 14px 0;
+      }
+      .tags li {
+        padding: 3px 11px;
+        border-radius: 99px;
+        font-size: 0.72rem;
+        font-weight: 600;
+        background: rgba(168, 85, 247, 0.15);
+        color: var(--ink);
+      }
+      .card__links {
+        display: flex;
+        gap: 18px;
+        font-size: 0.85rem;
+        font-weight: 600;
+        color: var(--accent);
+      }
+      .card__links a,
+      .card__more {
+        display: inline-flex;
+        align-items: center;
+        gap: 6px;
+      }
+      .card__links a:hover,
+      .card__more:hover {
+        text-decoration: underline;
+      }
+      .card--note time {
+        font-size: 0.75rem;
+        font-weight: 700;
+        color: var(--accent);
+        letter-spacing: 0.06em;
+      }
+      .card--note h3 {
+        margin-top: 4px;
+      }
+      .card__more {
+        margin-top: 14px;
+        font-size: 0.85rem;
+        font-weight: 600;
+        color: var(--accent);
+      }
+
+      .about {
+        display: grid;
+        grid-template-columns: 320px 1fr;
+        gap: 40px;
+        align-items: start;
+      }
+      .about__photo {
+        padding: 14px;
+        border-radius: 30px;
+        transform: rotate(-2deg);
+      }
+      .about__photo img {
+        border-radius: 20px;
+        width: 100%;
+        aspect-ratio: 1;
+        object-fit: cover;
+      }
+      .about__body > p {
+        margin-bottom: 14px;
+        color: var(--ink-soft);
+      }
+      .timeline {
+        margin-top: 26px;
+        border-left: 2px dashed rgba(236, 72, 153, 0.5);
+        padding-left: 24px;
+        display: grid;
+        gap: 20px;
+      }
+      .timeline li {
+        position: relative;
+      }
+      .timeline li::before {
+        content: "";
+        position: absolute;
+        left: -32px;
+        top: 6px;
+        width: 14px;
+        height: 14px;
+        border-radius: 50%;
+        background: var(--pink);
+        border: 3px solid #fff;
+      }
+      .timeline__year {
+        font-size: 0.72rem;
+        font-weight: 700;
+        letter-spacing: 0.08em;
+        color: var(--accent);
+      }
+      .timeline h3 {
+        font-size: 1.05rem;
+      }
+      .timeline small {
+        font-weight: 500;
+        color: var(--ink-soft);
+      }
+      .timeline p {
+        font-size: 0.9rem;
+        color: var(--ink-soft);
+      }
+
+      .skill-group {
+        padding: 22px;
+      }
+      .skill-group h3 {
+        margin-bottom: 14px;
+        color: var(--accent);
+      }
+      .skill-group li {
+        margin-bottom: 14px;
+      }
+      .skill__row {
+        display: flex;
+        justify-content: space-between;
+        font-size: 0.85rem;
+        font-weight: 500;
+        margin-bottom: 5px;
+      }
+      .bar--skill i {
+        width: 0;
+        transition: width 1.1s cubic-bezier(0.2, 0.8, 0.2, 1);
+      }
+
+      .contact {
+        display: grid;
+        grid-template-columns: 1fr 1.2fr;
+        gap: 24px;
+        align-items: start;
+      }
+      .contact__info,
+      .contact__form {
+        padding: 28px;
+      }
+      .contact__info p {
+        color: var(--ink-soft);
+        margin-bottom: 18px;
+      }
+      .contact__mail {
+        display: inline-flex;
+        align-items: center;
+        gap: 8px;
+        font-weight: 600;
+        color: var(--accent);
+        margin-bottom: 20px;
+      }
+      .socials--lg li {
+        width: auto;
+      }
+      .socials--lg a {
+        width: 44px;
+        height: 44px;
+        border-radius: 14px;
+        font-size: 1.1rem;
+      }
+      .field {
+        margin-bottom: 16px;
+      }
+      .field label {
+        display: block;
+        font-size: 0.82rem;
+        font-weight: 600;
+        margin-bottom: 6px;
+      }
+      .field input,
+      .field textarea {
+        width: 100%;
+        padding: 12px 14px;
+        border-radius: 14px;
+        border: 1.5px solid transparent;
+        background: var(--field);
+        resize: vertical;
+      }
+      .field input:focus,
+      .field textarea:focus {
+        outline: none;
+        border-color: var(--pink);
+        box-shadow: 0 0 0 4px rgba(236, 72, 153, 0.15);
+      }
+      .field [aria-invalid="true"] {
+        border-color: #e11d48;
+      }
+      .field__err {
+        min-height: 1.1em;
+        margin-top: 4px;
+        font-size: 0.78rem;
+        color: #e11d48;
+      }
+      [data-theme="dark"] .field__err {
+        color: #fda4af;
+      }
+      .form__status {
+        margin-top: 14px;
+        font-size: 0.9rem;
+        font-weight: 500;
+      }
+      .form__status.is-ok {
+        color: #059669;
+      }
+      [data-theme="dark"] .form__status.is-ok {
+        color: #6ee7b7;
+      }
+      .form__status.is-error {
+        color: #e11d48;
+      }
+
+      .footer {
+        position: relative;
+        z-index: 2;
+        text-align: center;
+        padding: 36px 20px 44px;
+        font-size: 0.85rem;
+        color: var(--ink-soft);
+      }
+      .footer__tag {
+        font-family: var(--font-script);
+        font-size: 1.5rem;
+        font-weight: 700;
+        color: var(--accent);
+        margin-bottom: 4px;
+      }
+
+      .mini-player {
+        position: fixed;
+        z-index: 120;
+        left: 16px;
+        bottom: 16px;
+        display: none;
+        align-items: center;
+        gap: 8px;
+        padding: 6px 8px 6px 16px;
+        border-radius: 999px;
+        font-size: 0.8rem;
+        font-weight: 500;
+      }
+
+      /* ===== Reveal animation (JS жишиж байгаа үед л) ===== */
+      .js [data-reveal] {
+        opacity: 0;
+        transform: translateY(26px);
+        transition:
+          opacity 0.7s ease,
+          transform 0.7s ease;
+      }
+      .js [data-reveal].is-in {
+        opacity: 1;
+        transform: none;
+      }
+      .js .card[data-reveal].is-in:hover {
+        transform: translateY(-6px);
+      }
+
+      /* ===== Tablet / mobile: hero нь урсдаг (flow) бүтэц ===== */
+      @media (max-width: 1099px) {
+        .hero {
+          min-height: 0;
+          display: flex;
+          flex-direction: column;
+          padding: 96px 20px 24px;
+          overflow: visible;
+        }
+        .hero__left {
+          position: static;
+          width: auto;
+          max-width: 560px;
+          margin: 0 auto 24px;
+          order: 1;
+          pointer-events: auto;
+        }
+        .hero__right,
+        .minimap,
+        .world__fg {
+          display: none;
+        }
+        .world {
+          position: relative;
+          inset: auto;
+          order: 2;
+          height: min(70vh, 520px);
+          border-radius: 26px;
+          box-shadow: var(--shadow);
+          border: 1px solid var(--glass-edge);
+        }
+        .hint__text--desktop {
+          display: none;
+        }
+        .hint__text--touch {
+          display: inline;
+        }
+        .mini-player:not([hidden]) {
+          display: flex;
+        }
+      }
+
+      @media (max-width: 899px) {
+        .topbar {
+          grid-template-columns: 1fr auto;
+          padding: 12px 16px;
+        }
+        .nav-toggle {
+          display: inline-grid;
+        }
+        .nav {
+          position: absolute;
+          top: 66px;
+          left: 16px;
+          right: 16px;
+          display: none;
+          border-radius: 22px;
+          padding: 10px;
+        }
+        .nav.is-open {
+          display: block;
+        }
+        .nav ul {
+          flex-direction: column;
+        }
+        .nav a {
+          padding: 13px 16px;
+        }
+        .about,
+        .contact {
+          grid-template-columns: 1fr;
+        }
+        .about__photo {
+          max-width: 280px;
+        }
+        .section {
+          padding: 72px 0;
+        }
+      }
+
+      @media (max-width: 560px) {
+        .actions__connect {
+          display: none;
+        }
+        .hero {
+          padding-top: 88px;
+        }
+        .world {
+          height: 440px;
+        }
+      }
+
+      /* ===== Reduced motion ===== */
+      @media (prefers-reduced-motion: reduce) {
+        html {
+          scroll-behavior: auto;
+        }
+        *,
+        *::before,
+        *::after {
+          animation: none !important;
+          transition: none !important;
+        }
+        .js [data-reveal] {
+          opacity: 1;
+          transform: none;
+        }
+        .sparkles {
+          display: none;
+        }
+      }
+    </style>
+  </head>
+  <body>
+    <a class="skip" href="#main">Skip to content</a>
+    <div class="sparkles" id="sparkles" aria-hidden="true"></div>
+
+    <!-- ============ TOP BAR ============ -->
+    <header class="topbar">
+      <a class="logo" href="#home" aria-label="Home"
+        >Uyangaa<span>.</span><i class="logo__heart" aria-hidden="true">♡</i></a
+      >
+      <nav class="nav glass" id="nav" aria-label="Primary">
+        <ul id="navLinks"></ul>
+      </nav>
+      <div class="actions">
+        <button
+          class="icon-btn glass"
+          id="themeBtn"
+          aria-label="Toggle dark mode"
+          aria-pressed="false"
+        ></button>
+        <button
+          class="icon-btn glass"
+          id="musicBtn"
+          aria-label="Play music"
+          aria-pressed="false"
+        ></button>
+        <a
+          class="btn btn--pink actions__connect"
+          href="#contact"
+          id="connectBtn"
+        ></a>
+        <button
+          class="icon-btn glass nav-toggle"
+          id="navToggle"
+          aria-label="Open menu"
+          aria-expanded="false"
+          aria-controls="nav"
+        ></button>
+      </div>
+    </header>
+
+    <main id="main">
+      <!-- ============ HERO ============ -->
+      <section class="hero" id="home" aria-labelledby="heroTitle">
+        <div
+          class="world"
+          id="world"
+          tabindex="0"
+          role="application"
+          aria-label="Interactive island map. Use W A S D or arrow keys to pan, or drag."
+        >
+          <div class="world__stage" id="stage">
+            <!-- Swappable: заавал data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyMDAwIDExMDAiIHdpZHRoPSIyMDAwIiBoZWlnaHQ9IjExMDAiPgogIDxkZWZzPgogICAgPGxpbmVhckdyYWRpZW50IGlkPSJza3kiIHgxPSIwIiB5MT0iMCIgeDI9IjAiIHkyPSIxIj4KICAgICAgPHN0b3Agb2Zmc2V0PSIwIiBzdG9wLWNvbG9yPSIjZmZkM2VhIi8+PHN0b3Agb2Zmc2V0PSIuMyIgc3RvcC1jb2xvcj0iI2UwY2RmZiIvPgogICAgICA8c3RvcCBvZmZzZXQ9Ii42MiIgc3RvcC1jb2xvcj0iI2E5ZDRmZiIvPjxzdG9wIG9mZnNldD0iMSIgc3RvcC1jb2xvcj0iIzY4YjBmMCIvPgogICAgPC9saW5lYXJHcmFkaWVudD4KICAgIDxyYWRpYWxHcmFkaWVudCBpZD0ic3VuIiBjeD0iLjUiIGN5PSIuNSIgcj0iLjUiPjxzdG9wIG9mZnNldD0iMCIgc3RvcC1jb2xvcj0iI2ZmZiIgc3RvcC1vcGFjaXR5PSIuOTUiLz48c3RvcCBvZmZzZXQ9IjEiIHN0b3AtY29sb3I9IiNmZmYiIHN0b3Atb3BhY2l0eT0iMCIvPjwvcmFkaWFsR3JhZGllbnQ+CiAgICA8bGluZWFyR3JhZGllbnQgaWQ9ImdyYXNzIiB4MT0iMCIgeTE9IjAiIHgyPSIwIiB5Mj0iMSI+PHN0b3Agb2Zmc2V0PSIwIiBzdG9wLWNvbG9yPSIjYzZmNWI4Ii8+PHN0b3Agb2Zmc2V0PSIxIiBzdG9wLWNvbG9yPSIjN2RkNjliIi8+PC9saW5lYXJHcmFkaWVudD4KICAgIDxsaW5lYXJHcmFkaWVudCBpZD0icm9jayIgeDE9IjAiIHkxPSIwIiB4Mj0iMCIgeTI9IjEiPjxzdG9wIG9mZnNldD0iMCIgc3RvcC1jb2xvcj0iI2MzYThkNiIvPjxzdG9wIG9mZnNldD0iMSIgc3RvcC1jb2xvcj0iIzZjNWE5YyIvPjwvbGluZWFyR3JhZGllbnQ+CiAgICA8bGluZWFyR3JhZGllbnQgaWQ9ImZhbGwiIHgxPSIwIiB5MT0iMCIgeDI9IjAiIHkyPSIxIj48c3RvcCBvZmZzZXQ9IjAiIHN0b3AtY29sb3I9IiNmZmYiIHN0b3Atb3BhY2l0eT0iLjk1Ii8+PHN0b3Agb2Zmc2V0PSIxIiBzdG9wLWNvbG9yPSIjZmZmIiBzdG9wLW9wYWNpdHk9Ii4xIi8+PC9saW5lYXJHcmFkaWVudD4KICAgIDxsaW5lYXJHcmFkaWVudCBpZD0idG93ZXIiIHgxPSIwIiB5MT0iMCIgeDI9IjAiIHkyPSIxIj48c3RvcCBvZmZzZXQ9IjAiIHN0b3AtY29sb3I9IiNmNmU2ZmYiLz48c3RvcCBvZmZzZXQ9IjEiIHN0b3AtY29sb3I9IiNiOGEwZjIiLz48L2xpbmVhckdyYWRpZW50PgogICAgPGxpbmVhckdyYWRpZW50IGlkPSJnbG93IiB4MT0iMCIgeTE9IjAiIHgyPSIxIiB5Mj0iMSI+PHN0b3Agb2Zmc2V0PSIwIiBzdG9wLWNvbG9yPSIjN2RkM2ZjIi8+PHN0b3Agb2Zmc2V0PSIxIiBzdG9wLWNvbG9yPSIjYTc4YmZhIi8+PC9saW5lYXJHcmFkaWVudD4KICAgIDxsaW5lYXJHcmFkaWVudCBpZD0iYmFsbG9vbiIgeDE9IjAiIHkxPSIwIiB4Mj0iMSIgeTI9IjEiPjxzdG9wIG9mZnNldD0iMCIgc3RvcC1jb2xvcj0iI2ZiN2ZiOCIvPjxzdG9wIG9mZnNldD0iMSIgc3RvcC1jb2xvcj0iI2VjNDg5OSIvPjwvbGluZWFyR3JhZGllbnQ+CiAgICA8ZyBpZD0iY2xvdWQiIGZpbGw9IiNmZmYiPjxlbGxpcHNlIGN4PSIwIiBjeT0iMCIgcng9IjkwIiByeT0iMjYiLz48ZWxsaXBzZSBjeD0iLTUyIiBjeT0iOSIgcng9IjYwIiByeT0iMjIiLz48ZWxsaXBzZSBjeD0iNTYiIGN5PSIxMSIgcng9IjcwIiByeT0iMjQiLz48L2c+CiAgICA8ZyBpZD0iaXNsIj4KICAgICAgPHBhdGggZD0iTS0xNTAgMEMtMTQwIDkwLTcwIDE1MCAwIDIwNSA3MCAxNTAgMTQwIDkwIDE1MCAwWiIgZmlsbD0idXJsKCNyb2NrKSIvPgogICAgICA8cGF0aCBkPSJNLTcwIDYwIC00MCAxMjBNMjAgODAgNTAgMTQwTS0xMCA0MCAwIDEwMCIgc3Ryb2tlPSIjZmZmIiBzdHJva2Utb3BhY2l0eT0iLjE4IiBzdHJva2Utd2lkdGg9IjUiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIvPgogICAgICA8ZWxsaXBzZSByeD0iMTUwIiByeT0iNDIiIGZpbGw9InVybCgjZ3Jhc3MpIi8+CiAgICAgIDxlbGxpcHNlIGN5PSItNiIgcng9IjEzMiIgcnk9IjMwIiBmaWxsPSIjZDlmYmQwIiBvcGFjaXR5PSIuNTUiLz4KICAgIDwvZz4KICAgIDxnIGlkPSJ0cmVlIj48cmVjdCB4PSItMyIgeT0iLTQiIHdpZHRoPSI2IiBoZWlnaHQ9IjE2IiByeD0iMyIgZmlsbD0iIzhiNWUzYyIvPjxjaXJjbGUgY3k9Ii0xNCIgcj0iMTQiIGZpbGw9IiNmOWE4ZDQiLz48Y2lyY2xlIGN4PSItOCIgY3k9Ii04IiByPSI5IiBmaWxsPSIjZjQ3MmI2IiBvcGFjaXR5PSIuOCIvPjwvZz4KICAgIDxnIGlkPSJwaW5lIj48cmVjdCB4PSItMyIgeT0iLTIiIHdpZHRoPSI2IiBoZWlnaHQ9IjEyIiBmaWxsPSIjOGI1ZTNjIi8+PHBhdGggZD0iTTAtMzQgMTQtNEgtMTRaIiBmaWxsPSIjNGZiZjdhIi8+PC9nPgogIDwvZGVmcz4KCiAgPHJlY3Qgd2lkdGg9IjIwMDAiIGhlaWdodD0iMTEwMCIgZmlsbD0idXJsKCNza3kpIi8+CiAgPGNpcmNsZSBjeD0iMTAwMCIgY3k9IjE3MCIgcj0iNTIwIiBmaWxsPSJ1cmwoI3N1bikiLz4KCiAgPCEtLSBmYXIgY2xvdWRzIC0tPgogIDxnIG9wYWNpdHk9Ii42NSI+CiAgICA8dXNlIGhyZWY9IiNjbG91ZCIgdHJhbnNmb3JtPSJ0cmFuc2xhdGUoMzAwIDE2MCkgc2NhbGUoMS40KSIvPjx1c2UgaHJlZj0iI2Nsb3VkIiB0cmFuc2Zvcm09InRyYW5zbGF0ZSgxNjUwIDEyMCkgc2NhbGUoMS4yKSIvPgogICAgPHVzZSBocmVmPSIjY2xvdWQiIHRyYW5zZm9ybT0idHJhbnNsYXRlKDkwMCA5MCkgc2NhbGUoLjkpIi8+PHVzZSBocmVmPSIjY2xvdWQiIHRyYW5zZm9ybT0idHJhbnNsYXRlKDE1MCA1NjApIHNjYWxlKDEuMSkiLz4KICAgIDx1c2UgaHJlZj0iI2Nsb3VkIiB0cmFuc2Zvcm09InRyYW5zbGF0ZSgxOTAwIDQyMCkgc2NhbGUoMS4zKSIvPgogIDwvZz4KCiAgPCEtLSBkZWNvcmF0aXZlIGlzbGFuZHMgLS0+CiAgPGcgdHJhbnNmb3JtPSJ0cmFuc2xhdGUoMzYwIDQyMCkgc2NhbGUoLjU1KSI+PHVzZSBocmVmPSIjaXNsIi8+PHVzZSBocmVmPSIjcGluZSIgdHJhbnNmb3JtPSJ0cmFuc2xhdGUoLTQwIC0xMCkgc2NhbGUoMS40KSIvPjx1c2UgaHJlZj0iI3RyZWUiIHRyYW5zZm9ybT0idHJhbnNsYXRlKDQwIC00KSBzY2FsZSgxLjQpIi8+PC9nPgogIDxnIHRyYW5zZm9ybT0idHJhbnNsYXRlKDUyMCA4MDApIHNjYWxlKC43KSI+PHVzZSBocmVmPSIjaXNsIi8+PHVzZSBocmVmPSIjdHJlZSIgdHJhbnNmb3JtPSJ0cmFuc2xhdGUoLTMwIC02KSBzY2FsZSgxLjMpIi8+PHVzZSBocmVmPSIjdHJlZSIgdHJhbnNmb3JtPSJ0cmFuc2xhdGUoNDAgLTIpIi8+PC9nPgogIDxnIHRyYW5zZm9ybT0idHJhbnNsYXRlKDE3NjAgNTgwKSBzY2FsZSguNikiPjx1c2UgaHJlZj0iI2lzbCIvPjx1c2UgaHJlZj0iI3BpbmUiIHRyYW5zZm9ybT0idHJhbnNsYXRlKC0yMCAtOCkgc2NhbGUoMS40KSIvPjx1c2UgaHJlZj0iI3BpbmUiIHRyYW5zZm9ybT0idHJhbnNsYXRlKDMwIC00KSIvPjwvZz4KICA8ZyB0cmFuc2Zvcm09InRyYW5zbGF0ZSgxNzAwIDkyMCkgc2NhbGUoLjUpIj48dXNlIGhyZWY9IiNpc2wiLz48dXNlIGhyZWY9IiN0cmVlIiB0cmFuc2Zvcm09InNjYWxlKDEuNCkiLz48L2c+CgogIDwhLS0gMDEgQWJvdXQ6IGNpdHkgaXNsYW5kIC0tPgogIDxnIHRyYW5zZm9ybT0idHJhbnNsYXRlKDgwMCAzOTApIj4KICAgIDx1c2UgaHJlZj0iI2lzbCIvPgogICAgPHBhdGggZD0iTTk2IDIwcTEwIDYwIDQgMTI1bDE4IDBxNC02Mi02LTExMHoiIGZpbGw9InVybCgjZmFsbCkiLz4KICAgIDxnPgogICAgICA8cmVjdCB4PSItNzAiIHk9Ii04NCIgd2lkdGg9IjMwIiBoZWlnaHQ9Ijg2IiByeD0iNSIgZmlsbD0idXJsKCN0b3dlcikiLz4KICAgICAgPHJlY3QgeD0iLTM2IiB5PSItMTUwIiB3aWR0aD0iMzQiIGhlaWdodD0iMTUyIiByeD0iNiIgZmlsbD0idXJsKCN0b3dlcikiLz4KICAgICAgPHBhdGggZD0iTS0xOS0xNTB2LTM0IiBzdHJva2U9IiNjMDg0ZmMiIHN0cm9rZS13aWR0aD0iNCIvPjxjaXJjbGUgY3g9Ii0xOSIgY3k9Ii0xODYiIHI9IjUiIGZpbGw9IiNlYzQ4OTkiLz4KICAgICAgPHJlY3QgeD0iMiIgeT0iLTEwNCIgd2lkdGg9IjMyIiBoZWlnaHQ9IjEwNiIgcng9IjUiIGZpbGw9InVybCgjdG93ZXIpIi8+CiAgICAgIDxyZWN0IHg9IjM4IiB5PSItNjAiIHdpZHRoPSIyOCIgaGVpZ2h0PSI2MiIgcng9IjUiIGZpbGw9InVybCgjdG93ZXIpIi8+CiAgICAgIDxnIGZpbGw9IiNlYzQ4OTkiIG9wYWNpdHk9Ii43NSI+CiAgICAgICAgPHJlY3QgeD0iLTYwIiB5PSItNzAiIHdpZHRoPSI4IiBoZWlnaHQ9IjgiLz48cmVjdCB4PSItNjAiIHk9Ii01MCIgd2lkdGg9IjgiIGhlaWdodD0iOCIvPgogICAgICAgIDxyZWN0IHg9Ii0yOCIgeT0iLTEzMCIgd2lkdGg9IjgiIGhlaWdodD0iOCIvPjxyZWN0IHg9Ii0xNCIgeT0iLTEzMCIgd2lkdGg9IjgiIGhlaWdodD0iOCIvPjxyZWN0IHg9Ii0yOCIgeT0iLTEwNCIgd2lkdGg9IjgiIGhlaWdodD0iOCIvPjxyZWN0IHg9Ii0xNCIgeT0iLTgwIiB3aWR0aD0iOCIgaGVpZ2h0PSI4Ii8+PHJlY3QgeD0iLTI4IiB5PSItNjAiIHdpZHRoPSI4IiBoZWlnaHQ9IjgiLz4KICAgICAgICA8cmVjdCB4PSIxMCIgeT0iLTkwIiB3aWR0aD0iOCIgaGVpZ2h0PSI4Ii8+PHJlY3QgeD0iMTAiIHk9Ii02MiIgd2lkdGg9IjgiIGhlaWdodD0iOCIvPjxyZWN0IHg9IjQ2IiB5PSItNDQiIHdpZHRoPSI4IiBoZWlnaHQ9IjgiLz4KICAgICAgPC9nPgogICAgPC9nPgogICAgPHVzZSBocmVmPSIjdHJlZSIgdHJhbnNmb3JtPSJ0cmFuc2xhdGUoLTEwMCAtNCkgc2NhbGUoMS4zKSIvPjx1c2UgaHJlZj0iI3RyZWUiIHRyYW5zZm9ybT0idHJhbnNsYXRlKDg4IC0yKSBzY2FsZSgxLjEpIi8+CiAgPC9nPgoKICA8IS0tIDAyIFByb2plY3RzOiB0ZWNoIGJ1aWxkaW5nIC0tPgogIDxnIHRyYW5zZm9ybT0idHJhbnNsYXRlKDExMDAgNDcwKSI+CiAgICA8dXNlIGhyZWY9IiNpc2wiLz4KICAgIDxwYXRoIGQ9Ik0tOTYgMjRxLTEwIDU1LTQgMTEwbC0xOCAwcS00LTU1IDYtMTAweiIgZmlsbD0idXJsKCNmYWxsKSIvPgogICAgPHJlY3QgeD0iLTU4IiB5PSItODYiIHdpZHRoPSIxMTYiIGhlaWdodD0iODQiIHJ4PSIxNCIgZmlsbD0iI2Y0ZWFmZiIgc3Ryb2tlPSIjYzRiNWZkIiBzdHJva2Utd2lkdGg9IjMiLz4KICAgIDxyZWN0IHg9Ii00NiIgeT0iLTc0IiB3aWR0aD0iOTIiIGhlaWdodD0iNTIiIHJ4PSI4IiBmaWxsPSJ1cmwoI2dsb3cpIi8+CiAgICA8dGV4dCB4PSIwIiB5PSItMzgiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtZmFtaWx5PSJtb25vc3BhY2UiIGZvbnQtd2VpZ2h0PSI3MDAiIGZvbnQtc2l6ZT0iMjgiIGZpbGw9IiNmZmYiPiZsdDsvJmd0OzwvdGV4dD4KICAgIDxyZWN0IHg9Ii03MCIgeT0iLTYiIHdpZHRoPSIxNDAiIGhlaWdodD0iOCIgcng9IjQiIGZpbGw9IiNkOGM3ZmIiLz4KICAgIDx1c2UgaHJlZj0iI3RyZWUiIHRyYW5zZm9ybT0idHJhbnNsYXRlKC0xMDAgLTIpIHNjYWxlKDEuMikiLz48dXNlIGhyZWY9IiNwaW5lIiB0cmFuc2Zvcm09InRyYW5zbGF0ZSg5OCAtMikgc2NhbGUoMS4yKSIvPgogIDwvZz4KCiAgPCEtLSAwMyBTa2lsbHM6IGRvbWUgLS0+CiAgPGcgdHJhbnNmb3JtPSJ0cmFuc2xhdGUoMTM4MCA0NDApIj4KICAgIDx1c2UgaHJlZj0iI2lzbCIvPgogICAgPHBhdGggZD0iTS02NCAwQTY0IDY0IDAgMCAxIDY0IDBaIiB0cmFuc2Zvcm09InRyYW5zbGF0ZSgwIC0yKSIgZmlsbD0iI2ZmZiIgZmlsbC1vcGFjaXR5PSIuNDUiIHN0cm9rZT0iI2Y5YThkNCIgc3Ryb2tlLXdpZHRoPSI0Ii8+CiAgICA8Y2lyY2xlIGN5PSItMzAiIHI9IjIwIiBmaWxsPSJ1cmwoI2dsb3cpIiBvcGFjaXR5PSIuOSIvPjxjaXJjbGUgY3k9Ii0zMCIgcj0iOCIgZmlsbD0iI2ZmZiIvPgogICAgPHVzZSBocmVmPSIjdHJlZSIgdHJhbnNmb3JtPSJ0cmFuc2xhdGUoLTEwMCAtMikgc2NhbGUoMS4yKSIvPjx1c2UgaHJlZj0iI3RyZWUiIHRyYW5zZm9ybT0idHJhbnNsYXRlKDEwMCAtMikgc2NhbGUoMS4xKSIvPgogIDwvZz4KCiAgPCEtLSAwNSBDb250YWN0OiBsaWdodGhvdXNlIC0tPgogIDxnIHRyYW5zZm9ybT0idHJhbnNsYXRlKDExODAgNjYwKSI+CiAgICA8dXNlIGhyZWY9IiNpc2wiLz4KICAgIDxwYXRoIGQ9Ik0tMTItMTIwaDI0bDggMTI0aC00MHoiIGZpbGw9IiNmZmYiLz48cGF0aCBkPSJNLTEwLTg0aDIwbDMgMjJoLTI2ek0tMTQtNDBoMjhsMyAyMmgtMzR6IiBmaWxsPSIjZjQ3MmI2Ii8+CiAgICA8cGF0aCBkPSJNLTE4LTEyMGgzNmwtMTgtMjZ6IiBmaWxsPSIjZWM0ODk5Ii8+PGNpcmNsZSBjeT0iLTEzMCIgcj0iNiIgZmlsbD0iI2ZkZTY4YSIvPgogICAgPHVzZSBocmVmPSIjdHJlZSIgdHJhbnNmb3JtPSJ0cmFuc2xhdGUoLTgwIC0yKSBzY2FsZSgxLjIpIi8+PHVzZSBocmVmPSIjdHJlZSIgdHJhbnNmb3JtPSJ0cmFuc2xhdGUoNzYgMCkiLz4KICA8L2c+CgogIDwhLS0gMDQgSm91cm5hbDogY2FiaW4gLS0+CiAgPGcgdHJhbnNmb3JtPSJ0cmFuc2xhdGUoMTM4MCA4NDApIj4KICAgIDx1c2UgaHJlZj0iI2lzbCIvPgogICAgPHBhdGggZD0iTS05NCAyNHEtMTAgNTUtNCAxMTBsLTE4IDBxLTQtNTUgNi0xMDB6IiBmaWxsPSJ1cmwoI2ZhbGwpIi8+CiAgICA8cmVjdCB4PSItNDYiIHk9Ii01NiIgd2lkdGg9IjkyIiBoZWlnaHQ9IjU4IiBmaWxsPSIjYzA4YTViIi8+CiAgICA8cGF0aCBkPSJNLTYwLTU0IDAtMTA0IDYwLTU0WiIgZmlsbD0iIzhiNGEzYSIvPjxyZWN0IHg9Ii0xMCIgeT0iLTM0IiB3aWR0aD0iMjAiIGhlaWdodD0iMzQiIHJ4PSIzIiBmaWxsPSIjNmIzZjJjIi8+CiAgICA8cmVjdCB4PSIyMiIgeT0iLTQyIiB3aWR0aD0iMTYiIGhlaWdodD0iMTYiIHJ4PSIzIiBmaWxsPSIjZmRlNjhhIi8+CiAgICA8dXNlIGhyZWY9IiNwaW5lIiB0cmFuc2Zvcm09InRyYW5zbGF0ZSgtMTAwIC00KSBzY2FsZSgxLjUpIi8+PHVzZSBocmVmPSIjdHJlZSIgdHJhbnNmb3JtPSJ0cmFuc2xhdGUoMTAwIC0yKSBzY2FsZSgxLjIpIi8+CiAgPC9nPgoKICA8IS0tIGJhbGxvb24gLS0+CiAgPGcgdHJhbnNmb3JtPSJ0cmFuc2xhdGUoMTU2MCAxNzApIj4KICAgIDxlbGxpcHNlIHJ4PSI0NCIgcnk9IjU0IiBmaWxsPSJ1cmwoI2JhbGxvb24pIi8+PHBhdGggZD0iTS0xMi01MlEtMzAgMC0xMCA1ME0xMi01MlEzMCAwIDEwIDUwIiBzdHJva2U9IiNmZmYiIHN0cm9rZS1vcGFjaXR5PSIuNSIgc3Ryb2tlLXdpZHRoPSIzIiBmaWxsPSJub25lIi8+CiAgICA8cGF0aCBkPSJNLTIyIDQ4IC0xMiA3OE0yMiA0OCAxMiA3OCIgc3Ryb2tlPSIjOGI1ZTNjIiBzdHJva2Utd2lkdGg9IjIiLz48cmVjdCB4PSItMTQiIHk9Ijc4IiB3aWR0aD0iMjgiIGhlaWdodD0iMTgiIHJ4PSI0IiBmaWxsPSIjYzA4YTViIi8+CiAgPC9nPgogIDwhLS0gYWlyc2hpcCAtLT4KICA8ZyB0cmFuc2Zvcm09InRyYW5zbGF0ZSg5ODAgMTMwKSI+PGVsbGlwc2Ugcng9IjQ0IiByeT0iMTYiIGZpbGw9IiNmNGVhZmYiLz48cGF0aCBkPSJNLTQ0IDAtNTgtMTB2MjB6IiBmaWxsPSIjZDhjN2ZiIi8+PHJlY3QgeD0iLTE0IiB5PSIxNCIgd2lkdGg9IjI4IiBoZWlnaHQ9IjciIHJ4PSIzIiBmaWxsPSIjYzA4NGZjIi8+PC9nPgoKICA8IS0tIHNlYSBvZiBjbG91ZHMgLS0+CiAgPGcgZmlsbD0iI2ZmZiI+CiAgICA8ZWxsaXBzZSBjeD0iMjAwIiBjeT0iMTA2MCIgcng9IjMyMCIgcnk9IjExMCIgb3BhY2l0eT0iLjkiLz48ZWxsaXBzZSBjeD0iNzAwIiBjeT0iMTA5MCIgcng9IjM2MCIgcnk9IjExMCIgb3BhY2l0eT0iLjg1Ii8+CiAgICA8ZWxsaXBzZSBjeD0iMTIwMCIgY3k9IjEwNzUiIHJ4PSIzODAiIHJ5PSIxMjAiIG9wYWNpdHk9Ii45Ii8+PGVsbGlwc2UgY3g9IjE3NTAiIGN5PSIxMDcwIiByeD0iMzYwIiByeT0iMTEwIiBvcGFjaXR5PSIuOSIvPgogICAgPGVsbGlwc2UgY3g9IjEwMDAiIGN5PSI5OTAiIHJ4PSIyNjAiIHJ5PSI2MCIgb3BhY2l0eT0iLjQ1Ii8+PGVsbGlwc2UgY3g9IjMwMCIgY3k9Ijk0MCIgcng9IjIyMCIgcnk9IjUwIiBvcGFjaXR5PSIuNCIvPgogIDwvZz4KICA8IS0tIHNhaWxib2F0IC0tPgogIDxnIHRyYW5zZm9ybT0idHJhbnNsYXRlKDE4MDAgMTAwMCkiPjxwYXRoIGQ9Ik0tNDAgMGg4MGwtMTQgMThoLTUyeiIgZmlsbD0iI2ZmZiIvPjxwYXRoIGQ9Ik0wLTZWLTcwTDM0LTEwek0tNC02LTQtNTYtMzAtMTB6IiBmaWxsPSIjZmJjZmU4Ii8+PC9nPgo8L3N2Zz4K-г өөрийн зургаар солиж болно (2000×1100) -->
+            <img
+              class="world__bg"
+              id="worldBg"
+              src="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyMDAwIDExMDAiIHdpZHRoPSIyMDAwIiBoZWlnaHQ9IjExMDAiPgogIDxkZWZzPgogICAgPGxpbmVhckdyYWRpZW50IGlkPSJza3kiIHgxPSIwIiB5MT0iMCIgeDI9IjAiIHkyPSIxIj4KICAgICAgPHN0b3Agb2Zmc2V0PSIwIiBzdG9wLWNvbG9yPSIjZmZkM2VhIi8+PHN0b3Agb2Zmc2V0PSIuMyIgc3RvcC1jb2xvcj0iI2UwY2RmZiIvPgogICAgICA8c3RvcCBvZmZzZXQ9Ii42MiIgc3RvcC1jb2xvcj0iI2E5ZDRmZiIvPjxzdG9wIG9mZnNldD0iMSIgc3RvcC1jb2xvcj0iIzY4YjBmMCIvPgogICAgPC9saW5lYXJHcmFkaWVudD4KICAgIDxyYWRpYWxHcmFkaWVudCBpZD0ic3VuIiBjeD0iLjUiIGN5PSIuNSIgcj0iLjUiPjxzdG9wIG9mZnNldD0iMCIgc3RvcC1jb2xvcj0iI2ZmZiIgc3RvcC1vcGFjaXR5PSIuOTUiLz48c3RvcCBvZmZzZXQ9IjEiIHN0b3AtY29sb3I9IiNmZmYiIHN0b3Atb3BhY2l0eT0iMCIvPjwvcmFkaWFsR3JhZGllbnQ+CiAgICA8bGluZWFyR3JhZGllbnQgaWQ9ImdyYXNzIiB4MT0iMCIgeTE9IjAiIHgyPSIwIiB5Mj0iMSI+PHN0b3Agb2Zmc2V0PSIwIiBzdG9wLWNvbG9yPSIjYzZmNWI4Ii8+PHN0b3Agb2Zmc2V0PSIxIiBzdG9wLWNvbG9yPSIjN2RkNjliIi8+PC9saW5lYXJHcmFkaWVudD4KICAgIDxsaW5lYXJHcmFkaWVudCBpZD0icm9jayIgeDE9IjAiIHkxPSIwIiB4Mj0iMCIgeTI9IjEiPjxzdG9wIG9mZnNldD0iMCIgc3RvcC1jb2xvcj0iI2MzYThkNiIvPjxzdG9wIG9mZnNldD0iMSIgc3RvcC1jb2xvcj0iIzZjNWE5YyIvPjwvbGluZWFyR3JhZGllbnQ+CiAgICA8bGluZWFyR3JhZGllbnQgaWQ9ImZhbGwiIHgxPSIwIiB5MT0iMCIgeDI9IjAiIHkyPSIxIj48c3RvcCBvZmZzZXQ9IjAiIHN0b3AtY29sb3I9IiNmZmYiIHN0b3Atb3BhY2l0eT0iLjk1Ii8+PHN0b3Agb2Zmc2V0PSIxIiBzdG9wLWNvbG9yPSIjZmZmIiBzdG9wLW9wYWNpdHk9Ii4xIi8+PC9saW5lYXJHcmFkaWVudD4KICAgIDxsaW5lYXJHcmFkaWVudCBpZD0idG93ZXIiIHgxPSIwIiB5MT0iMCIgeDI9IjAiIHkyPSIxIj48c3RvcCBvZmZzZXQ9IjAiIHN0b3AtY29sb3I9IiNmNmU2ZmYiLz48c3RvcCBvZmZzZXQ9IjEiIHN0b3AtY29sb3I9IiNiOGEwZjIiLz48L2xpbmVhckdyYWRpZW50PgogICAgPGxpbmVhckdyYWRpZW50IGlkPSJnbG93IiB4MT0iMCIgeTE9IjAiIHgyPSIxIiB5Mj0iMSI+PHN0b3Agb2Zmc2V0PSIwIiBzdG9wLWNvbG9yPSIjN2RkM2ZjIi8+PHN0b3Agb2Zmc2V0PSIxIiBzdG9wLWNvbG9yPSIjYTc4YmZhIi8+PC9saW5lYXJHcmFkaWVudD4KICAgIDxsaW5lYXJHcmFkaWVudCBpZD0iYmFsbG9vbiIgeDE9IjAiIHkxPSIwIiB4Mj0iMSIgeTI9IjEiPjxzdG9wIG9mZnNldD0iMCIgc3RvcC1jb2xvcj0iI2ZiN2ZiOCIvPjxzdG9wIG9mZnNldD0iMSIgc3RvcC1jb2xvcj0iI2VjNDg5OSIvPjwvbGluZWFyR3JhZGllbnQ+CiAgICA8ZyBpZD0iY2xvdWQiIGZpbGw9IiNmZmYiPjxlbGxpcHNlIGN4PSIwIiBjeT0iMCIgcng9IjkwIiByeT0iMjYiLz48ZWxsaXBzZSBjeD0iLTUyIiBjeT0iOSIgcng9IjYwIiByeT0iMjIiLz48ZWxsaXBzZSBjeD0iNTYiIGN5PSIxMSIgcng9IjcwIiByeT0iMjQiLz48L2c+CiAgICA8ZyBpZD0iaXNsIj4KICAgICAgPHBhdGggZD0iTS0xNTAgMEMtMTQwIDkwLTcwIDE1MCAwIDIwNSA3MCAxNTAgMTQwIDkwIDE1MCAwWiIgZmlsbD0idXJsKCNyb2NrKSIvPgogICAgICA8cGF0aCBkPSJNLTcwIDYwIC00MCAxMjBNMjAgODAgNTAgMTQwTS0xMCA0MCAwIDEwMCIgc3Ryb2tlPSIjZmZmIiBzdHJva2Utb3BhY2l0eT0iLjE4IiBzdHJva2Utd2lkdGg9IjUiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIvPgogICAgICA8ZWxsaXBzZSByeD0iMTUwIiByeT0iNDIiIGZpbGw9InVybCgjZ3Jhc3MpIi8+CiAgICAgIDxlbGxpcHNlIGN5PSItNiIgcng9IjEzMiIgcnk9IjMwIiBmaWxsPSIjZDlmYmQwIiBvcGFjaXR5PSIuNTUiLz4KICAgIDwvZz4KICAgIDxnIGlkPSJ0cmVlIj48cmVjdCB4PSItMyIgeT0iLTQiIHdpZHRoPSI2IiBoZWlnaHQ9IjE2IiByeD0iMyIgZmlsbD0iIzhiNWUzYyIvPjxjaXJjbGUgY3k9Ii0xNCIgcj0iMTQiIGZpbGw9IiNmOWE4ZDQiLz48Y2lyY2xlIGN4PSItOCIgY3k9Ii04IiByPSI5IiBmaWxsPSIjZjQ3MmI2IiBvcGFjaXR5PSIuOCIvPjwvZz4KICAgIDxnIGlkPSJwaW5lIj48cmVjdCB4PSItMyIgeT0iLTIiIHdpZHRoPSI2IiBoZWlnaHQ9IjEyIiBmaWxsPSIjOGI1ZTNjIi8+PHBhdGggZD0iTTAtMzQgMTQtNEgtMTRaIiBmaWxsPSIjNGZiZjdhIi8+PC9nPgogIDwvZGVmcz4KCiAgPHJlY3Qgd2lkdGg9IjIwMDAiIGhlaWdodD0iMTEwMCIgZmlsbD0idXJsKCNza3kpIi8+CiAgPGNpcmNsZSBjeD0iMTAwMCIgY3k9IjE3MCIgcj0iNTIwIiBmaWxsPSJ1cmwoI3N1bikiLz4KCiAgPCEtLSBmYXIgY2xvdWRzIC0tPgogIDxnIG9wYWNpdHk9Ii42NSI+CiAgICA8dXNlIGhyZWY9IiNjbG91ZCIgdHJhbnNmb3JtPSJ0cmFuc2xhdGUoMzAwIDE2MCkgc2NhbGUoMS40KSIvPjx1c2UgaHJlZj0iI2Nsb3VkIiB0cmFuc2Zvcm09InRyYW5zbGF0ZSgxNjUwIDEyMCkgc2NhbGUoMS4yKSIvPgogICAgPHVzZSBocmVmPSIjY2xvdWQiIHRyYW5zZm9ybT0idHJhbnNsYXRlKDkwMCA5MCkgc2NhbGUoLjkpIi8+PHVzZSBocmVmPSIjY2xvdWQiIHRyYW5zZm9ybT0idHJhbnNsYXRlKDE1MCA1NjApIHNjYWxlKDEuMSkiLz4KICAgIDx1c2UgaHJlZj0iI2Nsb3VkIiB0cmFuc2Zvcm09InRyYW5zbGF0ZSgxOTAwIDQyMCkgc2NhbGUoMS4zKSIvPgogIDwvZz4KCiAgPCEtLSBkZWNvcmF0aXZlIGlzbGFuZHMgLS0+CiAgPGcgdHJhbnNmb3JtPSJ0cmFuc2xhdGUoMzYwIDQyMCkgc2NhbGUoLjU1KSI+PHVzZSBocmVmPSIjaXNsIi8+PHVzZSBocmVmPSIjcGluZSIgdHJhbnNmb3JtPSJ0cmFuc2xhdGUoLTQwIC0xMCkgc2NhbGUoMS40KSIvPjx1c2UgaHJlZj0iI3RyZWUiIHRyYW5zZm9ybT0idHJhbnNsYXRlKDQwIC00KSBzY2FsZSgxLjQpIi8+PC9nPgogIDxnIHRyYW5zZm9ybT0idHJhbnNsYXRlKDUyMCA4MDApIHNjYWxlKC43KSI+PHVzZSBocmVmPSIjaXNsIi8+PHVzZSBocmVmPSIjdHJlZSIgdHJhbnNmb3JtPSJ0cmFuc2xhdGUoLTMwIC02KSBzY2FsZSgxLjMpIi8+PHVzZSBocmVmPSIjdHJlZSIgdHJhbnNmb3JtPSJ0cmFuc2xhdGUoNDAgLTIpIi8+PC9nPgogIDxnIHRyYW5zZm9ybT0idHJhbnNsYXRlKDE3NjAgNTgwKSBzY2FsZSguNikiPjx1c2UgaHJlZj0iI2lzbCIvPjx1c2UgaHJlZj0iI3BpbmUiIHRyYW5zZm9ybT0idHJhbnNsYXRlKC0yMCAtOCkgc2NhbGUoMS40KSIvPjx1c2UgaHJlZj0iI3BpbmUiIHRyYW5zZm9ybT0idHJhbnNsYXRlKDMwIC00KSIvPjwvZz4KICA8ZyB0cmFuc2Zvcm09InRyYW5zbGF0ZSgxNzAwIDkyMCkgc2NhbGUoLjUpIj48dXNlIGhyZWY9IiNpc2wiLz48dXNlIGhyZWY9IiN0cmVlIiB0cmFuc2Zvcm09InNjYWxlKDEuNCkiLz48L2c+CgogIDwhLS0gMDEgQWJvdXQ6IGNpdHkgaXNsYW5kIC0tPgogIDxnIHRyYW5zZm9ybT0idHJhbnNsYXRlKDgwMCAzOTApIj4KICAgIDx1c2UgaHJlZj0iI2lzbCIvPgogICAgPHBhdGggZD0iTTk2IDIwcTEwIDYwIDQgMTI1bDE4IDBxNC02Mi02LTExMHoiIGZpbGw9InVybCgjZmFsbCkiLz4KICAgIDxnPgogICAgICA8cmVjdCB4PSItNzAiIHk9Ii04NCIgd2lkdGg9IjMwIiBoZWlnaHQ9Ijg2IiByeD0iNSIgZmlsbD0idXJsKCN0b3dlcikiLz4KICAgICAgPHJlY3QgeD0iLTM2IiB5PSItMTUwIiB3aWR0aD0iMzQiIGhlaWdodD0iMTUyIiByeD0iNiIgZmlsbD0idXJsKCN0b3dlcikiLz4KICAgICAgPHBhdGggZD0iTS0xOS0xNTB2LTM0IiBzdHJva2U9IiNjMDg0ZmMiIHN0cm9rZS13aWR0aD0iNCIvPjxjaXJjbGUgY3g9Ii0xOSIgY3k9Ii0xODYiIHI9IjUiIGZpbGw9IiNlYzQ4OTkiLz4KICAgICAgPHJlY3QgeD0iMiIgeT0iLTEwNCIgd2lkdGg9IjMyIiBoZWlnaHQ9IjEwNiIgcng9IjUiIGZpbGw9InVybCgjdG93ZXIpIi8+CiAgICAgIDxyZWN0IHg9IjM4IiB5PSItNjAiIHdpZHRoPSIyOCIgaGVpZ2h0PSI2MiIgcng9IjUiIGZpbGw9InVybCgjdG93ZXIpIi8+CiAgICAgIDxnIGZpbGw9IiNlYzQ4OTkiIG9wYWNpdHk9Ii43NSI+CiAgICAgICAgPHJlY3QgeD0iLTYwIiB5PSItNzAiIHdpZHRoPSI4IiBoZWlnaHQ9IjgiLz48cmVjdCB4PSItNjAiIHk9Ii01MCIgd2lkdGg9IjgiIGhlaWdodD0iOCIvPgogICAgICAgIDxyZWN0IHg9Ii0yOCIgeT0iLTEzMCIgd2lkdGg9IjgiIGhlaWdodD0iOCIvPjxyZWN0IHg9Ii0xNCIgeT0iLTEzMCIgd2lkdGg9IjgiIGhlaWdodD0iOCIvPjxyZWN0IHg9Ii0yOCIgeT0iLTEwNCIgd2lkdGg9IjgiIGhlaWdodD0iOCIvPjxyZWN0IHg9Ii0xNCIgeT0iLTgwIiB3aWR0aD0iOCIgaGVpZ2h0PSI4Ii8+PHJlY3QgeD0iLTI4IiB5PSItNjAiIHdpZHRoPSI4IiBoZWlnaHQ9IjgiLz4KICAgICAgICA8cmVjdCB4PSIxMCIgeT0iLTkwIiB3aWR0aD0iOCIgaGVpZ2h0PSI4Ii8+PHJlY3QgeD0iMTAiIHk9Ii02MiIgd2lkdGg9IjgiIGhlaWdodD0iOCIvPjxyZWN0IHg9IjQ2IiB5PSItNDQiIHdpZHRoPSI4IiBoZWlnaHQ9IjgiLz4KICAgICAgPC9nPgogICAgPC9nPgogICAgPHVzZSBocmVmPSIjdHJlZSIgdHJhbnNmb3JtPSJ0cmFuc2xhdGUoLTEwMCAtNCkgc2NhbGUoMS4zKSIvPjx1c2UgaHJlZj0iI3RyZWUiIHRyYW5zZm9ybT0idHJhbnNsYXRlKDg4IC0yKSBzY2FsZSgxLjEpIi8+CiAgPC9nPgoKICA8IS0tIDAyIFByb2plY3RzOiB0ZWNoIGJ1aWxkaW5nIC0tPgogIDxnIHRyYW5zZm9ybT0idHJhbnNsYXRlKDExMDAgNDcwKSI+CiAgICA8dXNlIGhyZWY9IiNpc2wiLz4KICAgIDxwYXRoIGQ9Ik0tOTYgMjRxLTEwIDU1LTQgMTEwbC0xOCAwcS00LTU1IDYtMTAweiIgZmlsbD0idXJsKCNmYWxsKSIvPgogICAgPHJlY3QgeD0iLTU4IiB5PSItODYiIHdpZHRoPSIxMTYiIGhlaWdodD0iODQiIHJ4PSIxNCIgZmlsbD0iI2Y0ZWFmZiIgc3Ryb2tlPSIjYzRiNWZkIiBzdHJva2Utd2lkdGg9IjMiLz4KICAgIDxyZWN0IHg9Ii00NiIgeT0iLTc0IiB3aWR0aD0iOTIiIGhlaWdodD0iNTIiIHJ4PSI4IiBmaWxsPSJ1cmwoI2dsb3cpIi8+CiAgICA8dGV4dCB4PSIwIiB5PSItMzgiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtZmFtaWx5PSJtb25vc3BhY2UiIGZvbnQtd2VpZ2h0PSI3MDAiIGZvbnQtc2l6ZT0iMjgiIGZpbGw9IiNmZmYiPiZsdDsvJmd0OzwvdGV4dD4KICAgIDxyZWN0IHg9Ii03MCIgeT0iLTYiIHdpZHRoPSIxNDAiIGhlaWdodD0iOCIgcng9IjQiIGZpbGw9IiNkOGM3ZmIiLz4KICAgIDx1c2UgaHJlZj0iI3RyZWUiIHRyYW5zZm9ybT0idHJhbnNsYXRlKC0xMDAgLTIpIHNjYWxlKDEuMikiLz48dXNlIGhyZWY9IiNwaW5lIiB0cmFuc2Zvcm09InRyYW5zbGF0ZSg5OCAtMikgc2NhbGUoMS4yKSIvPgogIDwvZz4KCiAgPCEtLSAwMyBTa2lsbHM6IGRvbWUgLS0+CiAgPGcgdHJhbnNmb3JtPSJ0cmFuc2xhdGUoMTM4MCA0NDApIj4KICAgIDx1c2UgaHJlZj0iI2lzbCIvPgogICAgPHBhdGggZD0iTS02NCAwQTY0IDY0IDAgMCAxIDY0IDBaIiB0cmFuc2Zvcm09InRyYW5zbGF0ZSgwIC0yKSIgZmlsbD0iI2ZmZiIgZmlsbC1vcGFjaXR5PSIuNDUiIHN0cm9rZT0iI2Y5YThkNCIgc3Ryb2tlLXdpZHRoPSI0Ii8+CiAgICA8Y2lyY2xlIGN5PSItMzAiIHI9IjIwIiBmaWxsPSJ1cmwoI2dsb3cpIiBvcGFjaXR5PSIuOSIvPjxjaXJjbGUgY3k9Ii0zMCIgcj0iOCIgZmlsbD0iI2ZmZiIvPgogICAgPHVzZSBocmVmPSIjdHJlZSIgdHJhbnNmb3JtPSJ0cmFuc2xhdGUoLTEwMCAtMikgc2NhbGUoMS4yKSIvPjx1c2UgaHJlZj0iI3RyZWUiIHRyYW5zZm9ybT0idHJhbnNsYXRlKDEwMCAtMikgc2NhbGUoMS4xKSIvPgogIDwvZz4KCiAgPCEtLSAwNSBDb250YWN0OiBsaWdodGhvdXNlIC0tPgogIDxnIHRyYW5zZm9ybT0idHJhbnNsYXRlKDExODAgNjYwKSI+CiAgICA8dXNlIGhyZWY9IiNpc2wiLz4KICAgIDxwYXRoIGQ9Ik0tMTItMTIwaDI0bDggMTI0aC00MHoiIGZpbGw9IiNmZmYiLz48cGF0aCBkPSJNLTEwLTg0aDIwbDMgMjJoLTI2ek0tMTQtNDBoMjhsMyAyMmgtMzR6IiBmaWxsPSIjZjQ3MmI2Ii8+CiAgICA8cGF0aCBkPSJNLTE4LTEyMGgzNmwtMTgtMjZ6IiBmaWxsPSIjZWM0ODk5Ii8+PGNpcmNsZSBjeT0iLTEzMCIgcj0iNiIgZmlsbD0iI2ZkZTY4YSIvPgogICAgPHVzZSBocmVmPSIjdHJlZSIgdHJhbnNmb3JtPSJ0cmFuc2xhdGUoLTgwIC0yKSBzY2FsZSgxLjIpIi8+PHVzZSBocmVmPSIjdHJlZSIgdHJhbnNmb3JtPSJ0cmFuc2xhdGUoNzYgMCkiLz4KICA8L2c+CgogIDwhLS0gMDQgSm91cm5hbDogY2FiaW4gLS0+CiAgPGcgdHJhbnNmb3JtPSJ0cmFuc2xhdGUoMTM4MCA4NDApIj4KICAgIDx1c2UgaHJlZj0iI2lzbCIvPgogICAgPHBhdGggZD0iTS05NCAyNHEtMTAgNTUtNCAxMTBsLTE4IDBxLTQtNTUgNi0xMDB6IiBmaWxsPSJ1cmwoI2ZhbGwpIi8+CiAgICA8cmVjdCB4PSItNDYiIHk9Ii01NiIgd2lkdGg9IjkyIiBoZWlnaHQ9IjU4IiBmaWxsPSIjYzA4YTViIi8+CiAgICA8cGF0aCBkPSJNLTYwLTU0IDAtMTA0IDYwLTU0WiIgZmlsbD0iIzhiNGEzYSIvPjxyZWN0IHg9Ii0xMCIgeT0iLTM0IiB3aWR0aD0iMjAiIGhlaWdodD0iMzQiIHJ4PSIzIiBmaWxsPSIjNmIzZjJjIi8+CiAgICA8cmVjdCB4PSIyMiIgeT0iLTQyIiB3aWR0aD0iMTYiIGhlaWdodD0iMTYiIHJ4PSIzIiBmaWxsPSIjZmRlNjhhIi8+CiAgICA8dXNlIGhyZWY9IiNwaW5lIiB0cmFuc2Zvcm09InRyYW5zbGF0ZSgtMTAwIC00KSBzY2FsZSgxLjUpIi8+PHVzZSBocmVmPSIjdHJlZSIgdHJhbnNmb3JtPSJ0cmFuc2xhdGUoMTAwIC0yKSBzY2FsZSgxLjIpIi8+CiAgPC9nPgoKICA8IS0tIGJhbGxvb24gLS0+CiAgPGcgdHJhbnNmb3JtPSJ0cmFuc2xhdGUoMTU2MCAxNzApIj4KICAgIDxlbGxpcHNlIHJ4PSI0NCIgcnk9IjU0IiBmaWxsPSJ1cmwoI2JhbGxvb24pIi8+PHBhdGggZD0iTS0xMi01MlEtMzAgMC0xMCA1ME0xMi01MlEzMCAwIDEwIDUwIiBzdHJva2U9IiNmZmYiIHN0cm9rZS1vcGFjaXR5PSIuNSIgc3Ryb2tlLXdpZHRoPSIzIiBmaWxsPSJub25lIi8+CiAgICA8cGF0aCBkPSJNLTIyIDQ4IC0xMiA3OE0yMiA0OCAxMiA3OCIgc3Ryb2tlPSIjOGI1ZTNjIiBzdHJva2Utd2lkdGg9IjIiLz48cmVjdCB4PSItMTQiIHk9Ijc4IiB3aWR0aD0iMjgiIGhlaWdodD0iMTgiIHJ4PSI0IiBmaWxsPSIjYzA4YTViIi8+CiAgPC9nPgogIDwhLS0gYWlyc2hpcCAtLT4KICA8ZyB0cmFuc2Zvcm09InRyYW5zbGF0ZSg5ODAgMTMwKSI+PGVsbGlwc2Ugcng9IjQ0IiByeT0iMTYiIGZpbGw9IiNmNGVhZmYiLz48cGF0aCBkPSJNLTQ0IDAtNTgtMTB2MjB6IiBmaWxsPSIjZDhjN2ZiIi8+PHJlY3QgeD0iLTE0IiB5PSIxNCIgd2lkdGg9IjI4IiBoZWlnaHQ9IjciIHJ4PSIzIiBmaWxsPSIjYzA4NGZjIi8+PC9nPgoKICA8IS0tIHNlYSBvZiBjbG91ZHMgLS0+CiAgPGcgZmlsbD0iI2ZmZiI+CiAgICA8ZWxsaXBzZSBjeD0iMjAwIiBjeT0iMTA2MCIgcng9IjMyMCIgcnk9IjExMCIgb3BhY2l0eT0iLjkiLz48ZWxsaXBzZSBjeD0iNzAwIiBjeT0iMTA5MCIgcng9IjM2MCIgcnk9IjExMCIgb3BhY2l0eT0iLjg1Ii8+CiAgICA8ZWxsaXBzZSBjeD0iMTIwMCIgY3k9IjEwNzUiIHJ4PSIzODAiIHJ5PSIxMjAiIG9wYWNpdHk9Ii45Ii8+PGVsbGlwc2UgY3g9IjE3NTAiIGN5PSIxMDcwIiByeD0iMzYwIiByeT0iMTEwIiBvcGFjaXR5PSIuOSIvPgogICAgPGVsbGlwc2UgY3g9IjEwMDAiIGN5PSI5OTAiIHJ4PSIyNjAiIHJ5PSI2MCIgb3BhY2l0eT0iLjQ1Ii8+PGVsbGlwc2UgY3g9IjMwMCIgY3k9Ijk0MCIgcng9IjIyMCIgcnk9IjUwIiBvcGFjaXR5PSIuNCIvPgogIDwvZz4KICA8IS0tIHNhaWxib2F0IC0tPgogIDxnIHRyYW5zZm9ybT0idHJhbnNsYXRlKDE4MDAgMTAwMCkiPjxwYXRoIGQ9Ik0tNDAgMGg4MGwtMTQgMThoLTUyeiIgZmlsbD0iI2ZmZiIvPjxwYXRoIGQ9Ik0wLTZWLTcwTDM0LTEwek0tNC02LTQtNTYtMzAtMTB6IiBmaWxsPSIjZmJjZmU4Ii8+PC9nPgo8L3N2Zz4K"
+              width="2000"
+              height="1100"
+              alt="Illustrated fantasy floating islands in a pastel sky"
+              draggable="false"
+            />
+            <div id="hotspots"></div>
+          </div>
+
+          <div class="world__fg">
+            <ul class="signpost" id="signpost" aria-label="Motto"></ul>
+            <!-- Character placeholder (SVG) — өөрийн зургаар солиж болно -->
+            <svg
+              class="character"
+              viewBox="0 0 240 420"
+              role="img"
+              aria-label="Illustration of a girl with a bow, seen from behind, looking at the islands"
+            >
+              <ellipse
+                cx="120"
+                cy="410"
+                rx="70"
+                ry="8"
+                fill="rgba(60,30,90,.25)"
+              />
+              <rect
+                x="88"
+                y="270"
+                width="28"
+                height="125"
+                rx="13"
+                fill="#f6ead6"
+              />
+              <rect
+                x="124"
+                y="270"
+                width="28"
+                height="125"
+                rx="13"
+                fill="#f6ead6"
+              />
+              <ellipse
+                cx="101"
+                cy="398"
+                rx="20"
+                ry="10"
+                fill="#fff"
+                stroke="#f9a8d4"
+                stroke-width="3"
+              />
+              <ellipse
+                cx="139"
+                cy="398"
+                rx="20"
+                ry="10"
+                fill="#fff"
+                stroke="#f9a8d4"
+                stroke-width="3"
+              />
+              <path
+                d="M68 150 Q68 118 120 118 Q172 118 172 150 L178 284 Q120 300 62 284 Z"
+                fill="#f9a8d4"
+              />
+              <rect
+                x="48"
+                y="140"
+                width="24"
+                height="110"
+                rx="12"
+                fill="#f9a8d4"
+              />
+              <rect
+                x="168"
+                y="140"
+                width="24"
+                height="110"
+                rx="12"
+                fill="#f9a8d4"
+              />
+              <circle cx="60" cy="256" r="11" fill="#fbd5c2" />
+              <circle cx="180" cy="256" r="11" fill="#fbd5c2" />
+              <rect
+                x="82"
+                y="150"
+                width="76"
+                height="92"
+                rx="20"
+                fill="#f6e3c8"
+                stroke="#e3c79d"
+                stroke-width="3"
+              />
+              <rect
+                x="94"
+                y="196"
+                width="52"
+                height="34"
+                rx="10"
+                fill="#f0d3ab"
+              />
+              <path
+                d="M120 160l4 9 10 1-7 7 2 10-9-5-9 5 2-10-7-7 10-1z"
+                fill="#fbbf24"
+              />
+              <path
+                d="M76 88 Q76 36 120 36 Q164 36 164 88 L174 236 Q120 258 66 236 Z"
+                fill="#3b2a3d"
+              />
+              <path
+                d="M96 60 Q120 44 146 60"
+                stroke="#5a4660"
+                stroke-width="5"
+                fill="none"
+                stroke-linecap="round"
+              />
+              <path
+                d="M104 100 Q100 170 96 230"
+                stroke="#4d3a50"
+                stroke-width="4"
+                fill="none"
+                stroke-linecap="round"
+              />
+              <path d="M150 50 L186 28 L184 74 Z" fill="#f472b6" />
+              <path d="M150 50 L118 30 L120 74 Z" fill="#ec4899" />
+              <circle cx="150" cy="52" r="10" fill="#db2777" />
+            </svg>
+          </div>
+
+          <div class="world__hint glass" id="hint">
+            <span class="hint__text hint__text--desktop"
+              >Scroll / Use WASD to explore</span
+            >
+            <span class="hint__text hint__text--touch"
+              >Drag or use the keys to explore</span
+            >
+            <span class="keys">
+              <button
+                type="button"
+                class="key"
+                data-pan="0,-1"
+                aria-label="Pan up"
+              >
+                W
+              </button>
+              <button
+                type="button"
+                class="key"
+                data-pan="-1,0"
+                aria-label="Pan left"
+              >
+                A
+              </button>
+              <button
+                type="button"
+                class="key"
+                data-pan="0,1"
+                aria-label="Pan down"
+              >
+                S
+              </button>
+              <button
+                type="button"
+                class="key"
+                data-pan="1,0"
+                aria-label="Pan right"
+              >
+                D
+              </button>
+            </span>
+          </div>
         </div>
-        <div class="hero-meta">
-          <span><b class="status-dot"></b> Available for opportunities</span>
-          <span>BASED IN MONGOLIA</span>
+
+        <div class="hero__left" id="heroLeft"></div>
+        <aside
+          class="hero__right"
+          id="sidebar"
+          aria-label="Profile widgets"
+        ></aside>
+
+        <div class="minimap glass" id="minimap">
+          <p class="minimap__title">WORLD MAP</p>
+          <svg
+            viewBox="0 0 200 110"
+            id="minimapSvg"
+            role="img"
+            aria-label="Mini map of the islands"
+          ></svg>
+          <div class="minimap__zoom">
+            <button
+              type="button"
+              class="icon-btn glass"
+              id="zoomIn"
+              aria-label="Zoom in"
+            ></button>
+            <button
+              type="button"
+              class="icon-btn glass"
+              id="zoomOut"
+              aria-label="Zoom out"
+            ></button>
+          </div>
         </div>
+      </section>
+
+      <!-- ============ ABOUT ============ -->
+      <section
+        class="section"
+        id="about"
+        aria-labelledby="aboutTitle"
+      ></section>
+      <!-- ============ PROJECTS ============ -->
+      <section
+        class="section section--tint"
+        id="projects"
+        aria-labelledby="projectsTitle"
+      ></section>
+      <!-- ============ SKILLS ============ -->
+      <section
+        class="section"
+        id="skills"
+        aria-labelledby="skillsTitle"
+      ></section>
+      <!-- ============ JOURNAL ============ -->
+      <section
+        class="section section--tint"
+        id="journal"
+        aria-labelledby="journalTitle"
+      ></section>
+      <!-- ============ CONTACT ============ -->
+      <section
+        class="section"
+        id="contact"
+        aria-labelledby="contactTitle"
+      ></section>
+    </main>
+
+    <footer class="footer" id="footer"></footer>
+
+    <!-- Жижиг floating плеер (гар утсанд хөгжим тоглож байхад харагдана) -->
+    <div class="mini-player glass" id="miniPlayer" hidden>
+      <span class="mini-player__title" id="miniTitle"></span>
+      <button
+        type="button"
+        class="icon-btn"
+        id="miniToggle"
+        aria-label="Pause music"
+      ></button>
+    </div>
+
+    <noscript
+      ><p style="padding: 100px 24px; text-align: center">
+        Please enable JavaScript to view this portfolio.
+      </p></noscript
+    >
+
+    <script>
+      /* ==========================================================
+   data.js — БҮХ хувийн мэдээлэл энд байна.
+   Нэр, bio, төсөл, ур чадвар, холбоос, XP, хөгжим гэх мэтийг
+   зөвхөн энэ файлд засвал сайт бүхэлдээ шинэчлэгдэнэ.
+   ========================================================== */
+      /* ==========================================================
+   data.js — БҮХ хувийн мэдээлэл болон текст энд байна.
+   Нэр, bio, төсөл, ур чадвар, холбоос, XP, хөгжим, товчлуурын
+   бичвэр гээд бүгдийг зөвхөн энэ файлд засвал сайт шинэчлэгдэнэ.
+   ========================================================== */
+      window.CONTENT = {
+        name: "Уянгаа",
+        siteTitle: "Уянгаа — Full Stack хөгжүүлэгч",
+        email: "uyangaauka023@gmail.com", // өөрийн имэйлээр солино
+        cvLink: "assets/cv.pdf", // өөрийн CV-г энэ нэрээр assets/ дотор хийнэ
+
+        nav: [
+          { id: "home", label: "Нүүр" },
+          { id: "about", label: "Тухай" },
+          { id: "projects", label: "Төслүүд" },
+          { id: "skills", label: "Ур чадвар" },
+          { id: "journal", label: "Тэмдэглэл" },
+          { id: "contact", label: "Холбоо барих" },
+        ],
+
+        hero: {
+          label: "СЭРГЭЭ, БИ УЯНГАА 💗",
+          pre: "Би урам өгдөг",
+          accent: "дижитал туршлага",
+          post: "бүтээдэг.",
+          bio: "Pinecone-д Full Stack чиглэлээр суралцаж буй 21 настай хөгжүүлэгч. Үзэмжтэй, ашиглахад хялбар, утга учиртай вэб бүтээх дуртай.",
+          primaryBtn: "Миний ертөнцөөр аялах +",
+          secondaryBtn: "CV татах",
+          tagline: ["Бүтээх", "Кодлох", "Зохиох", "Өсөх"],
+        },
+
+        quest: {
+          title: "Одоогийн даалгавар",
+          text: "Код болон бүтээлч сэтгэлгээгээр гоё зүйлс бүтээж, түвшингээ ахиулна 💗",
+          level: 18,
+          exp: 12850,
+          expMax: 18900,
+        },
+
+        techStack: [
+          { name: "HTML", short: "H5", color: "#e34f26" },
+          { name: "CSS", short: "C3", color: "#2965f1" },
+          { name: "JavaScript", short: "JS", color: "#c9a400" },
+          { name: "React", short: "Re", color: "#0ea5e9" },
+          { name: "Next.js", short: "Nx", color: "#111827" },
+          { name: "Figma", short: "Fg", color: "#a259ff" },
+        ],
+        moreTech: [
+          { name: "Node.js", short: "No", color: "#C8A8E9" },
+          { name: "MongoDB", short: "Mo", color: "#2f8f3a" },
+          { name: "Tailwind", short: "Tw", color: "#99CDD8" },
+          { name: "Git", short: "Gt", color: "#f05032" },
+          { name: "ThunderClient", short: "Tc", color: "#657166" },
+        ],
+
+        socials: [
+          { name: "GitHub", icon: "github", url: "https://github.com/" },
+          {
+            name: "LinkedIn",
+            icon: "linkedin",
+            url: "https://www.linkedin.com/feed/",
+          },
+          {
+            name: "Instagram",
+            icon: "instagram",
+            url: "https://instagram.com/",
+          },
+          { name: "И-мэйл", icon: "mail", url: "https://mail.google.com/mail" },
+          { name: "Twitter", icon: "x", url: "https://x.com/" },
+        ],
+
+        profile: {
+          avatar: "assets/uyangaapro.png",
+          tagline: "Ирээдүйг бүтээнэ, нэг мөр кодоор.",
+        },
+        dailyXp: { value: 260, max: 500 },
+        badges: [
+          { icon: "star", label: "Өсөн нэмэгдэж буй одод", color: "#ec4899" },
+          { icon: "trophy", label: "Шилдэг бүтээгч", color: "#8b5cf6" },
+          { icon: "code", label: "Код шидтэн", color: "#2563eb" },
+          { icon: "gem", label: "Үнэт чулуу", color: "#059669" },
+        ],
+
+        music: {
+          label: "Одоогийн сэтгэл",
+          // src файл байхгүй бол плеер "demo горимоор" ажиллана (алдаа гарахгүй)
+          tracks: [
+            {
+              title: "Анхаарлын горим",
+              artist: "lofi beats",
+              src: "assets/rela.mp3",
+              duration: 184,
+            },
+            {
+              title: "Шөнийн код",
+              artist: "chill beats",
+              src: "assets/audio/night-coding.mp3",
+              duration: 212,
+            },
+          ],
+        },
+
+        note: "Төгс биш, ахиц чухал.",
+
+        /* x, y — "world map" дээрх байрлал (stage 2000 × 1100 px) */
+        hotspots: [
+          {
+            num: "01",
+            title: "Миний тухай",
+            tip: "Танилцъя",
+            target: "about",
+            x: 800,
+            y: 300,
+          },
+          {
+            num: "02",
+            title: "Төслүүд",
+            tip: "Миний бүтээсэн",
+            target: "projects",
+            x: 1100,
+            y: 380,
+          },
+          {
+            num: "03",
+            title: "Ур чадвар",
+            tip: "Миний багаж",
+            target: "skills",
+            x: 1380,
+            y: 350,
+          },
+          {
+            num: "04",
+            title: "Тэмдэглэл",
+            tip: "Миний бодол",
+            target: "journal",
+            x: 1380,
+            y: 760,
+          },
+          {
+            num: "05",
+            title: "Холбоо барих",
+            tip: "Холбогдоорой",
+            target: "contact",
+            x: 1180,
+            y: 570,
+          },
+        ],
+        signpost: ["Мөрөөд", "Төлөвлө", "Кодло", "Бүтээ", "Давт"],
+
+        about: {
+          eyebrow: "Миний тухай",
+          title: "Бяцхан түүх ✨",
+          photo: "assets/uyangaapro.png",
+          story: [
+            "Сайн байна уу, намайг Уянгаа гэдэг. Би 21 настай, одоо Pinecone-д Full Stack чиглэлээр суралцаж байна.",
+            "Интерфэйс зурахаас эхлээд сервер, өгөгдлийн сантай холбох хүртэл вэб бүтээх бүх замыг сонирхон сурч байгаа бөгөөд жижиг төсөл бүрээрээ дадлага хийдэг.",
+            "Хоолны завсарлагаагаар шинэ технологи судалж, сурсан зүйлээ тэмдэглэж, дараагийн төслөө төлөвлөх дуртай.",
+          ],
+          timeline: [
+            {
+              year: "Одоо",
+              title: "Full Stack суралцагч",
+              place: "Pinecone",
+              text: "Frontend болон Backend-ийн үндсийг бодит төслүүдээр дамжуулан сурч байна.",
+            },
+            {
+              year: "Өмнө",
+              title: "Вэб хөгжүүлэлтийн эхний алхам",
+              place: "Өөрөө суралцсан",
+              text: "HTML, CSS, JavaScript-ээр анхны хуудсуудаа бүтээсэн.",
+            },
+            {
+              year: "Дараа",
+              title: "Бүрэн төсөл",
+              place: "Зорилго",
+              text: "React, Next.js, Node.js, MongoDB ашиглан өөрийн бүрэн вэб апп бүтээх.",
+            },
+          ],
+        },
+
+        projects: {
+          eyebrow: "Төслүүд",
+          title: "Миний бүтээсэн зүйлс",
+          items: [
+            {
+              title: "Phone-shop",
+              desc: "Хоргодох байрны амьтдыг танилцуулж, үрчлүүлэхэд зориулсан вэб сайт.",
+              image: "assets/pinephone.png",
+              tags: ["HTML", "CSS", "JavaScript"],
+              live: "https://pine-phone.vercel.app/phones",
+              github: "https://github.com/uyangaax/pine-phone.git",
+            },
+            {
+              title: "Headphone Shop",
+              desc: "Чихэвчний онлайн дэлгүүрийн загвар: бүтээгдэхүүний жагсаалт, сагс.",
+              image: "assets/headphone.png",
+              tags: ["HTML", "CSS", "JavaScript"],
+              live: "http://headphone-shop-nine.vercel.app/",
+              github: "https://github.com/uyangaax/headphone-shop.git",
+            },
+            {
+              title: "Palm Pay",
+              desc: "Цэвэрхэн, хурдан, гар утсанд тохирсон  интерфэйстэй вэб апп.",
+              image: "assets/palm-pay.png",
+              tags: ["React", "CSS", "API"],
+              live: "https://palmpay-demo-phi.vercel.app/",
+              github: "https://github.com/uyangaax/palmpay-demo.git",
+            },
+
+            {
+              title: "Expence-tracker",
+              desc: "Цэвэрхэн, хурдан, гар утсанд тохирсон чатын интерфэйстэй вэб апп.",
+              image: "assets/ecpence-tracker.png",
+              tags: ["React", "CSS", "API"],
+              live: "https://expence-manager-topaz.vercel.app/",
+              github: "https://github.com/uyangaax/expence-manager.git",
+            },
+
+            {
+              title: "Cinema",
+              desc: "Цэвэрхэн, хурдан, гар утсанд тохирсон чатын интерфэйстэй вэб апп.",
+              image: "assets/cinema.png",
+              tags: ["React", "CSS", "API"],
+              live: "https://pine-cinema-pied.vercel.app/about",
+              github: "https://github.com/uyangaax/pine-cinema.git",
+            },
+            {
+              title: "my-backpack-components",
+              desc: "Цэвэрхэн, хурдан, гар утсанд тохирсон чатын интерфэйстэй вэб апп.",
+              image: "assets/backpack.png",
+              tags: ["React", "CSS", "API"],
+              live: "https://my-items-ten.vercel.app/",
+              github: "https://github.com/uyangaax/my-items.git",
+            },
+          ],
+        },
+
+        skills: {
+          eyebrow: "Ур чадвар",
+          title: "Миний багаж хэрэгсэл",
+          groups: [
+            {
+              name: "Frontend",
+              items: [
+                ["HTML", 90],
+                ["CSS", 85],
+                ["JavaScript", 75],
+                ["React", 60],
+                ["Next.js", 45],
+              ],
+            },
+            {
+              name: "Backend",
+              items: [
+                ["Node.js", 50],
+                ["MongoDB", 45],
+              ],
+            },
+            {
+              name: "Дизайн ба хэрэгсэл",
+              items: [
+                ["Figma", 70],
+                ["Git & GitHub", 65],
+              ],
+            },
+          ],
+        },
+
+        journal: {
+          eyebrow: "Тэмдэглэл",
+          title: "Миний бодол",
+          items: [
+            {
+              date: "2026.12.01",
+              title: "Pinecone-д сурсан эхний сарууд",
+              excerpt:
+                "Шинэ зүйл сурахад хамгийн хэцүү нь эхлэх, хамгийн сайхан нь жижиг ахиц гаргах мөч.",
+              url: "#",
+            },
+            {
+              date: "2026.11.15",
+              title: "Эхний React төсөл",
+              excerpt:
+                "Component гэж юу болохыг ойлгосон өдөр сурсан зүйл, алдсан зүйлсээ тэмдэглэв.",
+              url: "#",
+            },
+            {
+              date: "2026.11.02",
+              title: "Төгс биш, ахиц чухал",
+              excerpt:
+                "Төгс төслийг хэзээ нэгэн цагт хийхээс илүү жижиг зүйлийг өнөөдөр дуусгах нь дээр.",
+              url: "#",
+            },
+          ],
+        },
+
+        contact: {
+          eyebrow: "Холбоо барих",
+          title: "Холбогдоорой 💌",
+          text: "Санаа, төсөл, эсвэл зүгээр л мэндлэх гэсэн бол зурвасаа үлдээгээрэй, удахгүй хариулъя.",
+          // Form-ийг бодитоор ажиллуулах бол Formspree гэх мэт endpoint-ыг энд бичнэ:
+          formAction: "",
+        },
+
+        footer: { copyright: "© 2026 Уянгаа. 💗-ээр, маш их кодоор бүтээв." },
+
+        /* Товчлуур, шошго, алдааны мэдээллийн бичвэрүүд */
+        ui: {
+          connect: "Холбогдох",
+          techStack: "Технологиуд",
+          showMore: "нэмэлт технологи харуулах",
+          social: "Холбоосууд",
+          more: "Бусад",
+          moreAria: "Холбоо барих бусад арга",
+          avatarOf: "-гийн зураг",
+          dailyXp: "ӨДРИЙН XP",
+          badges: "ТЭМДЭГҮҮД",
+          viewAll: "БҮГДИЙГ ХАРАХ",
+          levelProgress: "Түвшний явц",
+          like: "Дуртай болгох",
+          seek: "Урагшлуулах",
+          prev: "Өмнөх дуу",
+          next: "Дараагийн дуу",
+          noteTitle: "ӨӨРТӨӨ ТЭМДЭГЛЭЛ",
+          portrait: "Хөрөг зураг:",
+          preview: "Төслийн зураг:",
+          live: "Үзэх",
+          github: "GitHub",
+          readMore: "Үргэлжлүүлэх",
+          fName: "Нэр",
+          fEmail: "И-мэйл",
+          fMsg: "Зурвас",
+          send: "Илгээх",
+          play: "Тоглуулах",
+          pause: "Түр зогсоох",
+          playMusic: "Хөгжим тоглуулах",
+          pauseMusic: "Хөгжим зогсоох",
+          toLight: "Цайвар горим руу шилжих",
+          toDark: "Харанхуй горим руу шилжих",
+          openMenu: "Цэс нээх",
+          closeMenu: "Цэс хаах",
+          errName: "Нэрээ оруулна уу (дор хаяж 2 тэмдэгт).",
+          errEmail: "Зөв и-мэйл хаяг оруулна уу.",
+          errMsg: "Зурвас дор хаяж 10 тэмдэгттэй байх ёстой.",
+          fixFields: "Тодруулсан талбаруудыг засна уу.",
+          sending: "Илгээж байна…",
+          sent: "Баярлалаа! Таны зурвас илгээгдлээ 💗",
+          failed: "Алдаа гарлаа. Дахин оролдох эсвэл надад имэйлээр бичнэ үү.",
+        },
+      };
+    </script>
+    <script>
+      /* ==========================================================
+   main.js — бүх интерактив логик. Агуулгыг data.js-ээс авна.
+   Хэсгүүд:
+   1. Туслах функц + icon-ууд
+   2. Агуулга зурах (render)
+   3. Theme (dark mode)
+   4. World map (pan, zoom, hotspot, minimap)
+   5. Хөгжим плеер
+   6. Nav (scroll spy, mobile menu)
+   7. Reveal animation, sparkles
+   8. Contact form validation
+   ========================================================== */
+      (function () {
+        "use strict";
+
+        const C = window.CONTENT;
+        const $ = (s, r = document) => r.querySelector(s);
+        const $$ = (s, r = document) => Array.from(r.querySelectorAll(s));
+        const reduceMotion = window.matchMedia(
+          "(prefers-reduced-motion: reduce)",
+        ).matches;
+        const fmt = (n) => Number(n).toLocaleString("en-US");
+        const clamp = (v, a, b) => Math.min(Math.max(v, a), b);
+
+        document.documentElement.classList.add("js");
+        document.title = C.siteTitle;
+
+        /* ---------- 1. Icons ---------- */
+        const ICONS = {
+          github:
+            '<path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.9a3.4 3.4 0 0 0-.9-2.6c3-.3 6.2-1.5 6.2-6.8a5.3 5.3 0 0 0-1.4-3.7 5 5 0 0 0-.1-3.7s-1.1-.3-3.7 1.4a12.8 12.8 0 0 0-6.700 0C6.800 2.800 5.700 3.100 5.700 3.100a5 5 0 0 0-.1 3.700 5.300 5.300 0 0 0-1.400 3.700c0 5.300 3.200 6.500 6.200 6.800a3.400 3.400 0 0 0-.9 2.600V22"/>',
+          linkedin:
+            '<path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-4 0v7h-4v-7a6 6 0 0 1 6-6z"/><rect x="2" y="9" width="4" height="12"/><circle cx="4" cy="4" r="2"/>',
+          instagram:
+            '<rect x="2" y="2" width="20" height="20" rx="5"/><path d="M16 11.4a4 4 0 1 1-7.900 1.200 4 4 0 0 1 7.900-1.200z"/><path d="M17.500 6.500h.01"/>',
+          mail: '<rect x="2" y="4" width="20" height="16" rx="3"/><path d="m22 7-10 6L2 7"/>',
+          x: '<path d="M4 4l16 16M20 4 4 20"/>',
+          plus: '<path d="M12 5v14M5 12h14"/>',
+          minus: '<path d="M5 12h14"/>',
+          send: '<path d="m22 2-11 11M22 2l-7 20-4-9-9-4z"/>',
+          moon: '<path d="M21 12.800A9 9 0 1 1 11.200 3a7 7 0 0 0 9.800 9.800z"/>',
+          sun: '<circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.900 4.900l1.400 1.400M17.700 17.700l1.400 1.400M2 12h2M20 12h2M4.900 19.100l1.400-1.400M17.700 6.300l1.400-1.400"/>',
+          music:
+            '<path d="M9 18V5l12-2v13"/><circle cx="6" cy="18" r="3"/><circle cx="18" cy="16" r="3"/>',
+          heart:
+            '<path d="M20.800 4.600a5.500 5.500 0 0 0-7.800 0L12 5.700l-1-1.100a5.500 5.500 0 0 0-7.800 7.800l1 1.100L12 21l7.800-7.500 1-1.100a5.500 5.500 0 0 0 0-7.800z"/>',
+          star: '<path d="m12 2 3.100 6.300 6.900 1-5 4.900 1.200 6.900L12 17.800 5.800 21.100 7 14.200 2 9.300l6.900-1z"/>',
+          trophy:
+            '<path d="M8 21h8M12 17v4M7 4h10v5a5 5 0 0 1-10 0zM17 5h3v2a3 3 0 0 1-3 3M7 5H4v2a3 3 0 0 0 3 3"/>',
+          code: '<path d="m16 18 6-6-6-6M8 6l-6 6 6 6"/>',
+          gem: '<path d="M6 3h12l4 6-10 12L2 9z"/><path d="M11 3 8 9l4 12 4-12-3-6M2 9h20"/>',
+          play: '<path d="M7 4l13 8-13 8z" fill="currentColor"/>',
+          pause: '<path d="M6 4h4v16H6zM14 4h4v16h-4z" fill="currentColor"/>',
+          next: '<path d="M5 4l10 8-10 8zM19 5v14"/>',
+          prev: '<path d="M19 4 9 12l10 8zM5 5v14"/>',
+          download: '<path d="M12 3v12m0 0-4-4m4 4 4-4M4 21h16"/>',
+          arrow: '<path d="M5 12h14M13 6l6 6-6 6"/>',
+          menu: '<path d="M4 6h16M4 12h16M4 18h16"/>',
+          close: '<path d="M6 6l12 12M18 6 6 18"/>',
+          home: '<path d="M3 11l9-8 9 8v9a1 1 0 0 1-1 1h-5v-6H9v6H4a1 1 0 0 1-1-1z"/>',
+          external:
+            '<path d="M14 3h7v7M21 3l-9 9M19 14v6a1 1 0 0 1-1 1H5a1 1 0 0 1-1-1V7a1 1 0 0 1 1-1h6"/>',
+        };
+        const icon = (n, cls = "") =>
+          `<svg class="ic ${cls}" viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">${ICONS[n] || ""}</svg>`;
+        const setIcon = (el, n) => {
+          el.innerHTML = icon(n);
+        };
+
+        /* ---------- 2. Render content ---------- */
+        function renderTopbar() {
+          $("#navLinks").innerHTML = C.nav
+            .map(
+              (l) =>
+                `<li><a href="#${l.id}" data-spy="${l.id}">${l.id === "home" ? icon("home") : ""}${l.label}</a></li>`,
+            )
+            .join("");
+          $("#connectBtn").innerHTML = `Let's Connect ${icon("send")}`;
+          setIcon($("#themeBtn"), "moon");
+          setIcon($("#musicBtn"), "music");
+          setIcon($("#navToggle"), "menu");
+          setIcon($("#zoomIn"), "plus");
+          setIcon($("#zoomOut"), "minus");
+        }
+
+        function renderHeroLeft() {
+          const h = C.hero,
+            q = C.quest;
+          const pct = Math.round((q.exp / q.expMax) * 100);
+          const chip = (t) =>
+            `<li class="tech"><span class="tech__ico" style="background:${t.color}">${t.short}</span><span class="tech__name">${t.name}</span></li>`;
+          $("#heroLeft").innerHTML = `
+      <p class="hero__label">${h.label}</p>
+      <h1 id="heroTitle">${h.pre} <span class="accent">${h.accent}</span> <span class="script">${h.post}</span></h1>
+      <p class="hero__bio">${h.bio}</p>
+      <div class="hero__btns">
+        <a class="btn btn--pink" href="#about">${h.primaryBtn}</a>
+        <a class="btn btn--ghost" href="${C.cvLink}" download>${h.secondaryBtn} ${icon("download")}</a>
       </div>
-      <div class="hero-visual reveal">
-        <div class="orbit orbit-one"></div>
-        <div class="orbit orbit-two"></div>
-        <div class="portrait-glow"></div>
-        <div class="portrait-frame">
-          <img src="images/profile.png" alt="Uyanga portrait" />
+
+      <section class="mini-card glass quest" aria-label="${q.title}">
+        <div class="quest__text">
+          <h2>${q.title} <span class="dot">●</span></h2>
+          <p>${q.text}</p>
         </div>
-        <div class="float-card code-card"><span class="code-icon">&lt;/&gt;</span><span>const creativity = true;</span></div>
-        <div class="float-card role-card"><span class="tiny-star">✦</span><span>DESIGN<br>× CODE</span></div>
-        <span class="spark spark-one">✦</span><span class="spark spark-two">✧</span>
-      </div>
-      <a class="scroll-indicator" href="#projects"><span></span> SCROLL TO EXPLORE</a>
-    </section>
+        <img class="quest__avatar" src="${C.profile.avatar}" alt="" width="64" height="64" />
+        <div class="quest__bar">
+          <div class="quest__row"><span>Lv. ${q.level}</span><span>${pct}%</span></div>
+          <div class="bar" role="progressbar" aria-label="Level progress" aria-valuemin="0" aria-valuemax="100" aria-valuenow="${pct}"><i style="width:${pct}%"></i></div>
+          <p class="quest__exp">EXP&nbsp; ${fmt(q.exp)} / ${fmt(q.expMax)}</p>
+        </div>
+      </section>
 
-    <section class="section projects-section" id="projects">
-      <div class="section-heading reveal">
-        <div><span class="eyebrow">SELECTED WORK</span><h2>Things I've <span class="gradient-text">built.</span></h2></div>
-        <p>A few experiments, ideas, and projects<br>that represent my learning journey.</p>
-      </div>
-      <div class="project-grid">
-        <article class="project-card project-large reveal">
-          <div class="project-art art-animal"><span class="art-symbol">🐾</span><span class="art-label">CARE · CONNECT · ADOPT</span><div class="art-orbit"></div></div>
-          <div class="project-info"><div><span class="project-type">NEXT.JS · API</span><h3>Animal Shelter</h3><p>A shelter platform to explore animals and their details.</p></div><a class="round-link" href="https://github.com/" target="_blank" rel="noreferrer" aria-label="Animal Shelter project">↗</a></div>
-        </article>
-        <article class="project-card reveal">
-          <div class="project-art art-headphone"><span class="art-symbol">♫</span><span class="art-label">SOUND IN STYLE</span><div class="headphone-shape">◉</div></div>
-          <div class="project-info"><div><span class="project-type">REACT · CSS</span><h3>Headphone Shop</h3><p>A product shopping experience with interactive options.</p></div><a class="round-link" href="https://github.com/" target="_blank" rel="noreferrer" aria-label="Headphone Shop project">↗</a></div>
-        </article>
-        <article class="project-card reveal">
-          <div class="project-art art-chat"><span class="art-symbol">✳</span><span class="art-label">MEET SOMEONE NEW</span><div class="chat-bubble">•••</div></div>
-          <div class="project-info"><div><span class="project-type">UI/UX · FIGMA</span><h3>ChatNova</h3><p>A concept for a fresh, AI-powered random chat experience.</p></div><a class="round-link" href="https://www.figma.com/" target="_blank" rel="noreferrer" aria-label="ChatNova design">↗</a></div>
-        </article>
-      </div>
-      <p class="edit-note">Tip: replace the sample project links with your own GitHub repositories and Figma case studies.</p>
-    </section>
+      <section class="mini-card glass" aria-label="Tech stack">
+        <h2>Tech Stack</h2>
+        <ul class="techs" id="techList">
+          ${C.techStack.map(chip).join("")}
+          <li><button type="button" class="tech__more" id="techMore" aria-expanded="false" aria-label="Show ${C.moreTech.length} more technologies">+${C.moreTech.length}</button></li>
+        </ul>
+        <ul class="techs techs--extra" id="techExtra" hidden>${C.moreTech.map(chip).join("")}</ul>
+      </section>
 
-    <section class="section about-section" id="about">
-      <div class="about-panel reveal">
-        <span class="eyebrow">A LITTLE INTRODUCTION</span>
-        <h2>Curious mind.<br><span class="gradient-text">Creative builder.</span></h2>
-        <p>Hi, I'm Uyanga. I'm a frontend developer who enjoys turning ideas into clean, useful, and engaging web experiences. I love learning how things work, experimenting with new technologies, and bringing thoughtful details into every project.</p>
-        <a class="button button-outline" href="#contact">Let's connect <span>↗</span></a>
-      </div>
-      <div class="about-side reveal">
-        <div class="stat-row"><strong>01</strong><div><h3>Keep learning</h3><p>Always exploring new tools and ideas.</p></div></div>
-        <div class="stat-row"><strong>02</strong><div><h3>Build with purpose</h3><p>Making experiences clear and easy to use.</p></div></div>
-        <div class="stat-row"><strong>03</strong><div><h3>Stay curious</h3><p>Finding inspiration in everyday details.</p></div></div>
-      </div>
-    </section>
+      <section class="mini-card glass" aria-label="Social links">
+        <h2>Let's Connect</h2>
+        <ul class="socials">
+          ${C.socials.map((s) => `<li><a href="${s.url}" aria-label="${s.name}" title="${s.name}" target="_blank" rel="noopener">${icon(s.icon)}</a><span>${s.name}</span></li>`).join("")}
+          <li><a href="#contact" aria-label="More ways to contact me">${icon("plus")}</a><span>More</span></li>
+        </ul>
+      </section>
 
-    <section class="section skills-section">
-      <div class="section-heading reveal"><div><span class="eyebrow">MY TOOLKIT</span><h2>Skills & <span class="gradient-text">tools.</span></h2></div><p>The technologies I'm learning<br>and using to bring ideas to life.</p></div>
-      <div class="skills-grid reveal">
-        <div class="skill"><span>01</span><b>HTML</b><small>Structure</small></div>
-        <div class="skill"><span>02</span><b>CSS</b><small>Styling</small></div>
-        <div class="skill"><span>03</span><b>JavaScript</b><small>Interaction</small></div>
-        <div class="skill"><span>04</span><b>React</b><small>Components</small></div>
-        <div class="skill"><span>05</span><b>Next.js</b><small>Web apps</small></div>
-        <div class="skill"><span>06</span><b>Figma</b><small>UI / UX</small></div>
-      </div>
-    </section>
+      <p class="tagline glass"><span class="tagline__ico">${icon("heart")}</span>${C.hero.tagline.join(" · ")}</p>
+    `;
+          $("#techMore").addEventListener("click", (e) => {
+            const extra = $("#techExtra");
+            extra.hidden = !extra.hidden;
+            e.currentTarget.setAttribute(
+              "aria-expanded",
+              String(!extra.hidden),
+            );
+          });
+        }
 
-    <section class="section contact-section" id="contact">
-      <div class="contact-card reveal">
-        <div class="contact-decoration">✦</div>
-        <span class="eyebrow">HAVE AN IDEA?</span>
-        <h2>Let's create<br><span class="gradient-text">something great.</span></h2>
-        <p>Have a project, an opportunity, or just want to say hello? I'd love to hear from you.</p>
-        <a class="button button-primary" href="mailto:hello@example.com">Say Hello <span>↗</span></a>
-      </div>
-    </section>
-  </main>
+        function renderSidebar() {
+          const x = C.dailyXp,
+            m = C.music;
+          const xpPct = Math.round((x.value / x.max) * 100);
+          $("#sidebar").innerHTML = `
+      <section class="glass side-card">
+        <div class="profile">
+          <img src="${C.profile.avatar}" alt="${C.name}'s avatar" width="56" height="56" />
+          <div><h2>${C.name}</h2><p>${C.profile.tagline}</p></div>
+        </div>
+        <div class="xp">
+          <p class="side-title">DAILY XP</p>
+          <div class="xp__row">
+            <span class="xp__badge">XP</span>
+            <div class="bar" role="progressbar" aria-label="Daily XP" aria-valuemin="0" aria-valuemax="${x.max}" aria-valuenow="${x.value}"><i style="width:${xpPct}%"></i></div>
+            <span class="xp__val">${x.value} / ${x.max}</span>
+          </div>
+        </div>
+        <div class="badges">
+          <p class="side-title">BADGES</p>
+          <ul>${C.badges.map((b) => `<li style="color:${b.color}" title="${b.label}">${icon(b.icon)}<span class="sr">${b.label}</span></li>`).join("")}</ul>
+        </div>
+        <a class="view-all" href="#skills">VIEW ALL ${icon("arrow")}</a>
+      </section>
 
-  <footer class="footer"><a class="brand" href="#home">UYANGA<span>.</span></a><p>Designed & built with curiosity.</p><span>© <span id="year"></span> UYANGA</span></footer>
-  <button class="back-top" aria-label="Back to top">↑</button>
-  <script src="script.js"></script>
-</body>
+      <section class="glass side-card player" aria-label="${m.label}">
+        <p class="side-title">${m.label.toUpperCase()}</p>
+        <div class="player__top">
+          <div class="player__cover" aria-hidden="true">🎧</div>
+          <div class="player__meta"><b id="trackTitle"></b><small id="trackArtist"></small></div>
+          <button type="button" class="icon-btn player__heart" id="likeBtn" aria-pressed="false" aria-label="Like this track">${icon("heart")}</button>
+        </div>
+        <label class="sr" for="seek">Seek</label>
+        <input type="range" id="seek" min="0" max="100" value="0" step="0.1" />
+        <div class="player__ctrl">
+          <button type="button" class="icon-btn" id="prevBtn" aria-label="Previous track">${icon("prev")}</button>
+          <button type="button" class="icon-btn player__play" id="playBtn" aria-label="Play"></button>
+          <button type="button" class="icon-btn" id="nextBtn" aria-label="Next track">${icon("next")}</button>
+        </div>
+      </section>
+
+      <aside class="note" aria-label="Note to self">
+        <p class="note__title">NOTE TO SELF</p>
+        <p class="note__text">${C.note}</p>
+        <span class="note__heart">${icon("heart")}</span>
+      </aside>
+    `;
+        }
+
+        const sectionHead = (id, eyebrow, title) =>
+          `<div class="container"><header class="section__head" data-reveal><p class="eyebrow">${eyebrow}</p><h2 id="${id}">${title}</h2></header>`;
+
+        function renderSections() {
+          const a = C.about;
+          $("#about").innerHTML =
+            `${sectionHead("aboutTitle", a.eyebrow, a.title)}
+      <div class="about">
+        <figure class="about__photo glass" data-reveal><img src="${a.photo}" alt="Portrait of ${C.name}" width="320" height="320" loading="lazy" /></figure>
+        <div class="about__body" data-reveal>
+          ${a.story.map((p) => `<p>${p}</p>`).join("")}
+          <ol class="timeline">
+            ${a.timeline.map((t) => `<li><span class="timeline__year">${t.year}</span><h3>${t.title} <small>· ${t.place}</small></h3><p>${t.text}</p></li>`).join("")}
+          </ol>
+        </div>
+      </div></div>`;
+
+          const p = C.projects;
+          $("#projects").innerHTML =
+            `${sectionHead("projectsTitle", p.eyebrow, p.title)}
+      <div class="grid grid--projects">
+        ${p.items
+          .map(
+            (it) => `
+          <article class="card glass" data-reveal>
+            <img src="${it.image}" alt="Preview of ${it.title}" width="800" height="500" loading="lazy" />
+            <div class="card__body">
+              <h3>${it.title}</h3>
+              <p>${it.desc}</p>
+              <ul class="tags">${it.tags.map((t) => `<li>${t}</li>`).join("")}</ul>
+              <div class="card__links">
+                <a href="${it.live}" target="_blank" rel="noopener">Live ${icon("external")}</a>
+                <a href="${it.github}" target="_blank" rel="noopener">GitHub ${icon("github")}</a>
+              </div>
+            </div>
+          </article>`,
+          )
+          .join("")}
+      </div></div>`;
+
+          const s = C.skills;
+          $("#skills").innerHTML =
+            `${sectionHead("skillsTitle", s.eyebrow, s.title)}
+      <div class="grid grid--skills">
+        ${s.groups
+          .map(
+            (g) => `
+          <div class="card glass skill-group" data-reveal>
+            <h3>${g.name}</h3>
+            <ul>${g.items
+              .map(
+                ([n, v]) => `
+              <li><div class="skill__row"><span>${n}</span><span>${v}%</span></div>
+              <div class="bar bar--skill" role="progressbar" aria-label="${n}" aria-valuemin="0" aria-valuemax="100" aria-valuenow="${v}"><i data-w="${v}"></i></div></li>`,
+              )
+              .join("")}
+            </ul>
+          </div>`,
+          )
+          .join("")}
+      </div></div>`;
+
+          const j = C.journal;
+          $("#journal").innerHTML =
+            `${sectionHead("journalTitle", j.eyebrow, j.title)}
+      <div class="grid grid--journal">
+        ${j.items
+          .map(
+            (it) => `
+          <article class="card glass card--note" data-reveal>
+            <div class="card__body">
+              <time>${it.date}</time>
+              <h3>${it.title}</h3>
+              <p>${it.excerpt}</p>
+              <a class="card__more" href="${it.url}">Read more ${icon("arrow")}</a>
+            </div>
+          </article>`,
+          )
+          .join("")}
+      </div></div>`;
+
+          const c = C.contact;
+          $("#contact").innerHTML =
+            `${sectionHead("contactTitle", c.eyebrow, c.title)}
+      <div class="contact">
+        <div class="contact__info glass" data-reveal>
+          <p>${c.text}</p>
+          <a class="contact__mail" href="mailto:${C.email}">${icon("mail")} ${C.email}</a>
+          <ul class="socials socials--lg">
+            ${C.socials.map((so) => `<li><a href="${so.url}" aria-label="${so.name}" target="_blank" rel="noopener">${icon(so.icon)}</a></li>`).join("")}
+          </ul>
+        </div>
+        <form class="contact__form glass" id="contactForm" novalidate data-reveal>
+          <div class="field"><label for="cName">Name</label><input id="cName" name="name" type="text" autocomplete="name" aria-describedby="eName" /><p class="field__err" id="eName"></p></div>
+          <div class="field"><label for="cEmail">Email</label><input id="cEmail" name="email" type="email" autocomplete="email" aria-describedby="eEmail" /><p class="field__err" id="eEmail"></p></div>
+          <div class="field"><label for="cMsg">Message</label><textarea id="cMsg" name="message" rows="5" aria-describedby="eMsg"></textarea><p class="field__err" id="eMsg"></p></div>
+          <button class="btn btn--pink" type="submit">Send ${icon("send")}</button>
+          <p class="form__status" id="formStatus" role="status" aria-live="polite"></p>
+        </form>
+      </div></div>`;
+
+          $("#footer").innerHTML =
+            `<p class="footer__tag">${C.hero.tagline.join(" · ")}</p><p>${C.footer.copyright}</p>`;
+        }
+
+        /* ---------- 3. Theme ---------- */
+        function initTheme() {
+          const root = document.documentElement;
+          const btn = $("#themeBtn");
+          let saved = null;
+          try {
+            saved = localStorage.getItem("theme");
+          } catch (e) {
+            /* ignore */
+          }
+          const dark = saved
+            ? saved === "dark"
+            : window.matchMedia("(prefers-color-scheme: dark)").matches;
+          const apply = (isDark) => {
+            root.setAttribute("data-theme", isDark ? "dark" : "light");
+            btn.setAttribute("aria-pressed", String(isDark));
+            btn.setAttribute(
+              "aria-label",
+              isDark ? "Switch to light mode" : "Switch to dark mode",
+            );
+            setIcon(btn, isDark ? "sun" : "moon");
+          };
+          apply(dark);
+          btn.addEventListener("click", () => {
+            const next = root.getAttribute("data-theme") !== "dark";
+            apply(next);
+            try {
+              localStorage.setItem("theme", next ? "dark" : "light");
+            } catch (e) {
+              /* ignore */
+            }
+          });
+        }
+
+        /* ---------- 4. World map ---------- */
+        function initWorld() {
+          const STAGE_W = 2000,
+            STAGE_H = 1100;
+          const world = $("#world"),
+            stage = $("#stage"),
+            hero = $("#home");
+          let vw = 0,
+            vh = 0,
+            px = 0,
+            py = 0,
+            userZoom = 1,
+            z = 1;
+          let moved = false,
+            heroVisible = true,
+            hovering = false;
+
+          // Hotspots
+          $("#hotspots").innerHTML = C.hotspots
+            .map(
+              (h) => `
+      <button type="button" class="hotspot" data-target="${h.target}" style="left:${h.x}px;top:${h.y}px"
+              aria-label="${h.num} ${h.title} — ${h.tip}">
+        <span class="hotspot__inner">
+          <span class="hotspot__num">${h.num}</span>
+          <span class="hotspot__card"><b>${h.title}</b><small>${h.tip}</small></span>
+        </span>
+      </button>`,
+            )
+            .join("");
+          $$(".hotspot").forEach((b) =>
+            b.addEventListener("click", () => {
+              if (moved) return;
+              const el = document.getElementById(b.dataset.target);
+              if (el)
+                el.scrollIntoView({
+                  behavior: reduceMotion ? "auto" : "smooth",
+                  block: "start",
+                });
+            }),
+          );
+
+          // Signpost
+          const marks = ["♡", "✦", "</>", "✎", "↻"];
+          $("#signpost").innerHTML = C.signpost
+            .map(
+              (t, i) =>
+                `<li style="--i:${i}"><span>${t}</span><i aria-hidden="true">${marks[i % marks.length]}</i></li>`,
+            )
+            .join("");
+
+          // Minimap
+          const mm = $("#minimapSvg");
+          const decor = [
+            [360, 420],
+            [520, 780],
+            [1750, 560],
+            [1700, 900],
+          ];
+          mm.innerHTML = `
+      <defs><linearGradient id="mmw" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#bfe3ff"/><stop offset="1" stop-color="#7fb8f0"/></linearGradient></defs>
+      <rect width="200" height="110" fill="url(#mmw)"/>
+      ${decor.map(([x, y]) => `<ellipse cx="${x / 10}" cy="${y / 10}" rx="9" ry="5" fill="#a7e0a8"/>`).join("")}
+      ${C.hotspots.map((h) => `<ellipse cx="${h.x / 10}" cy="${h.y / 10 + 8}" rx="11" ry="6" fill="#8fd69a"/><circle cx="${h.x / 10}" cy="${h.y / 10 + 8}" r="2" fill="#fff"/>`).join("")}
+      <rect id="mmView" fill="rgba(236,72,153,.12)" stroke="#ec4899" stroke-width="1.5" rx="3"/>
+      <g id="mmPin"><path d="M0 0c-4-5-6-7.500-6-10.500a6 6 0 0 1 12 0C6-7.500 4-5 0 0z" fill="#ec4899" stroke="#fff" stroke-width="1.200"/><circle cy="-10.500" r="2.200" fill="#fff"/></g>`;
+          const mmView = $("#mmView"),
+            mmPin = $("#mmPin");
+
+          const minZoom = () => Math.max(vw / STAGE_W, vh / STAGE_H);
+          function clampPan() {
+            px = clamp(px, 0, Math.max(0, STAGE_W * z - vw));
+            py = clamp(py, 0, Math.max(0, STAGE_H * z - vh));
+          }
+          function apply() {
+            z = clamp(Math.max(userZoom, minZoom()), minZoom(), 1.7);
+            clampPan();
+            stage.style.transform = `translate(${-px}px, ${-py}px) scale(${z})`;
+            stage.style.setProperty("--inv", String(1 / z));
+            const x = px / z / 10,
+              y = py / z / 10,
+              w = vw / z / 10,
+              h = vh / z / 10;
+            mmView.setAttribute("x", x);
+            mmView.setAttribute("y", y);
+            mmView.setAttribute("width", w);
+            mmView.setAttribute("height", h);
+            mmPin.setAttribute(
+              "transform",
+              `translate(${x + w / 2} ${y + h / 2 + 5})`,
+            );
+          }
+          function measure() {
+            vw = world.clientWidth;
+            vh = world.clientHeight;
+            apply();
+          }
+          function focusAt(sx, sy, fx, fy) {
+            // stage point (sx,sy) → viewport (fx*vw, fy*vh)
+            px = sx * z - fx * vw;
+            py = sy * z - fy * vh;
+            apply();
+          }
+          function setZoom(nz) {
+            const cx = (px + vw / 2) / z,
+              cy = (py + vh / 2) / z;
+            userZoom = clamp(nz, 0.5, 1.7);
+            z = clamp(Math.max(userZoom, minZoom()), minZoom(), 1.7);
+            px = cx * z - vw / 2;
+            py = cy * z - vh / 2;
+            apply();
+          }
+
+          measure();
+          focusAt(1090, 460, vw >= 1100 ? 0.53 : 0.5, 0.5);
+          window.addEventListener("resize", measure);
+          if ("ResizeObserver" in window)
+            new ResizeObserver(measure).observe(world);
+
+          $("#zoomIn").addEventListener("click", () => setZoom(z + 0.15));
+          $("#zoomOut").addEventListener("click", () => setZoom(z - 0.15));
+          mm.addEventListener("click", (e) => {
+            const r = mm.getBoundingClientRect();
+            const sx = ((e.clientX - r.left) / r.width) * STAGE_W,
+              sy = ((e.clientY - r.top) / r.height) * STAGE_H;
+            focusAt(sx, sy, 0.5, 0.5);
+          });
+
+          // Drag
+          let drag = null;
+          world.addEventListener("pointerdown", (e) => {
+            if (
+              e.target.closest(".hotspot") ||
+              (e.pointerType === "mouse" && e.button !== 0)
+            )
+              return;
+            drag = { x: e.clientX, y: e.clientY, px, py };
+            moved = false;
+            world.setPointerCapture(e.pointerId);
+            world.classList.add("is-drag");
+          });
+          world.addEventListener("pointermove", (e) => {
+            if (!drag) return;
+            const dx = e.clientX - drag.x,
+              dy = e.clientY - drag.y;
+            if (Math.abs(dx) + Math.abs(dy) > 4) moved = true;
+            px = drag.px - dx;
+            py = drag.py - dy;
+            apply();
+          });
+          const endDrag = () => {
+            drag = null;
+            world.classList.remove("is-drag");
+            setTimeout(() => {
+              moved = false;
+            }, 0);
+          };
+          world.addEventListener("pointerup", endDrag);
+          world.addEventListener("pointercancel", endDrag);
+          world.addEventListener("mouseenter", () => {
+            hovering = true;
+          });
+          world.addEventListener("mouseleave", () => {
+            hovering = false;
+          });
+
+          // Keyboard (WASD / arrows)
+          const keys = new Set();
+          let raf = 0,
+            last = 0;
+          const dirs = {
+            w: [0, -1],
+            a: [-1, 0],
+            s: [0, 1],
+            d: [1, 0],
+            arrowup: [0, -1],
+            arrowleft: [-1, 0],
+            arrowdown: [0, 1],
+            arrowright: [1, 0],
+          };
+          const typing = (t) =>
+            t &&
+            (/^(INPUT|TEXTAREA|SELECT)$/.test(t.tagName) ||
+              t.isContentEditable);
+          function loop(ts) {
+            const dt = Math.min(48, ts - last) / 1000;
+            last = ts;
+            let dx = 0,
+              dy = 0;
+            keys.forEach((k) => {
+              dx += dirs[k][0];
+              dy += dirs[k][1];
+            });
+            if (dx || dy) {
+              px += dx * 640 * dt;
+              py += dy * 640 * dt;
+              apply();
+            }
+            raf = keys.size ? requestAnimationFrame(loop) : 0;
+          }
+          window.addEventListener("keydown", (e) => {
+            const k = e.key.toLowerCase();
+            if (
+              !(k in dirs) ||
+              e.ctrlKey ||
+              e.metaKey ||
+              e.altKey ||
+              typing(e.target)
+            )
+              return;
+            const isArrow = k.startsWith("arrow");
+            const active = isArrow
+              ? hovering || world.contains(document.activeElement)
+              : heroVisible;
+            if (!active) return;
+            if (isArrow) e.preventDefault();
+            keys.add(k);
+            if (!raf) {
+              last = performance.now();
+              raf = requestAnimationFrame(loop);
+            }
+          });
+          window.addEventListener("keyup", (e) =>
+            keys.delete(e.key.toLowerCase()),
+          );
+          window.addEventListener("blur", () => keys.clear());
+
+          // On-screen W A S D keys (touch friendly)
+          $$(".key").forEach((b) =>
+            b.addEventListener("click", () => {
+              const [dx, dy] = b.dataset.pan.split(",").map(Number);
+              px += dx * 180;
+              py += dy * 180;
+              apply();
+            }),
+          );
+
+          if ("IntersectionObserver" in window) {
+            new IntersectionObserver(
+              (en) => {
+                heroVisible = en[0].intersectionRatio > 0.35;
+              },
+              { threshold: [0, 0.35, 1] },
+            ).observe(hero);
+          }
+        }
+
+        /* ---------- 5. Music player ---------- */
+        function initMusic() {
+          const tracks = C.music.tracks;
+          const audio = new Audio();
+          audio.preload = "none";
+          const st = {
+            i: 0,
+            playing: false,
+            t: 0,
+            fake: false,
+            timer: 0,
+            liked: false,
+          };
+          const els = {
+            title: $("#trackTitle"),
+            artist: $("#trackArtist"),
+            seek: $("#seek"),
+            play: $("#playBtn"),
+            like: $("#likeBtn"),
+            navBtn: $("#musicBtn"),
+            mini: $("#miniPlayer"),
+            miniTitle: $("#miniTitle"),
+            miniBtn: $("#miniToggle"),
+          };
+          const cur = () => tracks[st.i];
+          const dur = () =>
+            !st.fake && isFinite(audio.duration) && audio.duration > 0
+              ? audio.duration
+              : cur().duration;
+
+          function ui() {
+            els.title.textContent = cur().title;
+            els.artist.textContent = cur().artist;
+            els.miniTitle.textContent = `${cur().title} — ${cur().artist}`;
+            setIcon(els.play, st.playing ? "pause" : "play");
+            setIcon(els.miniBtn, st.playing ? "pause" : "play");
+            els.play.setAttribute("aria-label", st.playing ? "Pause" : "Play");
+            els.miniBtn.setAttribute(
+              "aria-label",
+              st.playing ? "Pause music" : "Play music",
+            );
+            els.navBtn.setAttribute("aria-pressed", String(st.playing));
+            els.navBtn.setAttribute(
+              "aria-label",
+              st.playing ? "Pause music" : "Play music",
+            );
+            els.navBtn.classList.toggle("is-on", st.playing);
+            els.mini.hidden = !st.playing;
+          }
+          function progress() {
+            const pct = dur() ? (st.t / dur()) * 100 : 0;
+            els.seek.value = pct;
+            els.seek.style.setProperty("--p", pct + "%");
+          }
+          function stopFake() {
+            clearInterval(st.timer);
+            st.timer = 0;
+          }
+          function startFake() {
+            stopFake();
+            st.timer = setInterval(() => {
+              st.t += 0.25;
+              if (st.t >= dur()) {
+                next();
+                return;
+              }
+              progress();
+            }, 250);
+          }
+          function play() {
+            st.playing = true;
+            ui();
+            if (st.fake) {
+              startFake();
+              return;
+            }
+            const p = audio.play();
+            if (p && p.catch)
+              p.catch(() => {
+                st.fake = true;
+                if (st.playing) startFake();
+              });
+          }
+          function pause() {
+            st.playing = false;
+            audio.pause();
+            stopFake();
+            ui();
+          }
+          function load(i) {
+            st.i = (i + tracks.length) % tracks.length;
+            st.t = 0;
+            st.fake = false;
+            stopFake();
+            audio.src = cur().src;
+            progress();
+            if (st.playing) play();
+            else ui();
+          }
+          function next() {
+            load(st.i + 1);
+          }
+
+          audio.addEventListener("error", () => {
+            st.fake = true;
+            if (st.playing) startFake();
+          });
+          audio.addEventListener("timeupdate", () => {
+            if (!st.fake) {
+              st.t = audio.currentTime;
+              progress();
+            }
+          });
+          audio.addEventListener("ended", next);
+
+          els.play.addEventListener("click", () =>
+            st.playing ? pause() : play(),
+          );
+          els.miniBtn.addEventListener("click", () =>
+            st.playing ? pause() : play(),
+          );
+          els.navBtn.addEventListener("click", () =>
+            st.playing ? pause() : play(),
+          );
+          $("#nextBtn").addEventListener("click", next);
+          $("#prevBtn").addEventListener("click", () => load(st.i - 1));
+          els.like.addEventListener("click", () => {
+            st.liked = !st.liked;
+            els.like.setAttribute("aria-pressed", String(st.liked));
+            els.like.classList.toggle("is-on", st.liked);
+          });
+          els.seek.addEventListener("input", () => {
+            st.t = (els.seek.value / 100) * dur();
+            if (!st.fake) audio.currentTime = st.t;
+            progress();
+          });
+
+          audio.src = cur().src;
+          ui();
+        }
+
+        /* ---------- 6. Navigation ---------- */
+        function initNav() {
+          const nav = $("#nav"),
+            toggle = $("#navToggle");
+          const setOpen = (open) => {
+            nav.classList.toggle("is-open", open);
+            toggle.setAttribute("aria-expanded", String(open));
+            toggle.setAttribute(
+              "aria-label",
+              open ? "Close menu" : "Open menu",
+            );
+            setIcon(toggle, open ? "close" : "menu");
+          };
+          toggle.addEventListener("click", () =>
+            setOpen(!nav.classList.contains("is-open")),
+          );
+          nav.addEventListener("click", (e) => {
+            if (e.target.closest("a")) setOpen(false);
+          });
+          window.addEventListener("keydown", (e) => {
+            if (e.key === "Escape") setOpen(false);
+          });
+
+          const links = $$("[data-spy]");
+          const setActive = (id) =>
+            links.forEach((l) => {
+              const on = l.dataset.spy === id;
+              l.classList.toggle("is-active", on);
+              if (on) l.setAttribute("aria-current", "page");
+              else l.removeAttribute("aria-current");
+            });
+          setActive("home");
+          if ("IntersectionObserver" in window) {
+            const io = new IntersectionObserver(
+              (en) =>
+                en.forEach((e) => {
+                  if (e.isIntersecting) setActive(e.target.id);
+                }),
+              { rootMargin: "-45% 0px -50% 0px" },
+            );
+            C.nav.forEach((n) => {
+              const s = document.getElementById(n.id);
+              if (s) io.observe(s);
+            });
+          }
+        }
+
+        /* ---------- 7. Reveal + sparkles ---------- */
+        function initReveal() {
+          const targets = $$("[data-reveal]");
+          const show = (el) => {
+            el.classList.add("is-in");
+            $$(".bar--skill i", el).forEach((b) => {
+              b.style.width = b.dataset.w + "%";
+            });
+          };
+          if (reduceMotion || !("IntersectionObserver" in window)) {
+            targets.forEach(show);
+            return;
+          }
+          const io = new IntersectionObserver(
+            (en) =>
+              en.forEach((e) => {
+                if (e.isIntersecting) {
+                  show(e.target);
+                  io.unobserve(e.target);
+                }
+              }),
+            { threshold: 0.15 },
+          );
+          targets.forEach((t) => io.observe(t));
+        }
+
+        function initSparkles() {
+          if (reduceMotion) return;
+          const box = $("#sparkles");
+          const chars = ["✦", "✧", "♡", "✦", "·"];
+          const n = window.innerWidth < 700 ? 12 : 22;
+          for (let i = 0; i < n; i++) {
+            const s = document.createElement("span");
+            s.textContent = chars[i % chars.length];
+            s.style.cssText = `left:${Math.random() * 100}%;top:${Math.random() * 100}%;font-size:${10 + Math.random() * 16}px;animation-duration:${4 + Math.random() * 6}s;animation-delay:${-Math.random() * 8}s`;
+            box.appendChild(s);
+          }
+        }
+
+        /* ---------- 8. Contact form ---------- */
+        function initForm() {
+          const form = $("#contactForm"),
+            status = $("#formStatus");
+          const fields = {
+            name: {
+              el: $("#cName"),
+              err: $("#eName"),
+              test: (v) =>
+                v.trim().length >= 2
+                  ? ""
+                  : "Please enter your name (at least 2 characters).",
+            },
+            email: {
+              el: $("#cEmail"),
+              err: $("#eEmail"),
+              test: (v) =>
+                /^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test(v.trim())
+                  ? ""
+                  : "Please enter a valid email address.",
+            },
+            message: {
+              el: $("#cMsg"),
+              err: $("#eMsg"),
+              test: (v) =>
+                v.trim().length >= 10
+                  ? ""
+                  : "Your message should be at least 10 characters.",
+            },
+          };
+          const check = (f) => {
+            const msg = f.test(f.el.value);
+            f.err.textContent = msg;
+            f.el.setAttribute("aria-invalid", msg ? "true" : "false");
+            return !msg;
+          };
+          Object.values(fields).forEach((f) => {
+            f.el.addEventListener("blur", () => check(f));
+            f.el.addEventListener("input", () => {
+              if (f.el.getAttribute("aria-invalid") === "true") check(f);
+            });
+          });
+          form.addEventListener("submit", async (e) => {
+            e.preventDefault();
+            status.className = "form__status";
+            const results = Object.values(fields).map(check);
+            if (results.includes(false)) {
+              status.textContent = "Please fix the highlighted fields.";
+              status.classList.add("is-error");
+              Object.values(fields)
+                .find((f) => f.el.getAttribute("aria-invalid") === "true")
+                .el.focus();
+              return;
+            }
+            status.textContent = "Sending…";
+            try {
+              if (C.contact.formAction) {
+                const res = await fetch(C.contact.formAction, {
+                  method: "POST",
+                  body: new FormData(form),
+                  headers: { Accept: "application/json" },
+                });
+                if (!res.ok) throw new Error("bad response");
+              } else {
+                await new Promise((r) => setTimeout(r, 600)); // demo — бодит endpoint-гүй үед
+              }
+              status.textContent = "Thank you! Your message has been sent 💗";
+              status.classList.add("is-ok");
+              form.reset();
+            } catch (err) {
+              status.textContent =
+                "Something went wrong. Please try again or email me directly.";
+              status.classList.add("is-error");
+            }
+          });
+        }
+
+        /* ---------- Boot ---------- */
+        renderTopbar();
+        renderHeroLeft();
+        renderSidebar();
+        renderSections();
+        initTheme();
+        initWorld();
+        initMusic();
+        initNav();
+        initReveal();
+        initSparkles();
+        initForm();
+      })();
+    </script>
+  </body>
 </html>
